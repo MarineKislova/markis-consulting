@@ -1,0 +1,50 @@
+@use "../utils/_mixins" as mh;
+
+.hero {
+  background: url(../../img/hero.png) center center / cover no-repeat;
+  width: 100%;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    @include mh.adaptiv-value("padding", 50, 30, 0);
+    @include mh.adaptiv-value("gap", 50, 30, 0);
+    // padding: 50px;
+    // gap: 50px;
+    h1 {
+      padding-left: 5%;
+      font-size: 36px;
+      font-family: "Playfair Display";
+      color: #845003;
+      font-weight: 500;
+      text-align: center;
+      max-width: 500px;
+      line-height: 50px;
+    }
+
+    h3 {
+      font-size: 24px;
+      font-family: "Playfair Display";
+      color: #845003;
+      text-align: center;
+      max-width: 600px;
+      line-height: 40px;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 600px;
+  }
+
+  &__card {
+    max-width: 100px;
+    text-align: center;
+    line-height: 20px;
+    font-weight: 600;
+
+  }
+}

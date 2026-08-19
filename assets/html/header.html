@@ -1,0 +1,125 @@
+<header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/" aria-label="home"><img src="../img/logo1-removebg-preview.png" alt="logo"></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/">Головна</a></li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Послуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="#">One</a></li>
+              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Products</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="#">One</a></li>
+              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link"><a href="#">About Us</a></li>
+        <li class="header__menu-link"><a href="#">Contacts</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="#">Home</a></li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Services</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Products</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link"><a href="#">About Us</a></li>
+          <li class="mobile-menu__nav-link"><a href="#">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <!-- Сделали кнопкой, добавили aria-атрибуты -->
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">UA</button>
+
+        <!-- Добавили hidden по умолчанию -->
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </li>
+          <li class="header__lang-item">
+            <a href="/ru/" hreflang="ru" lang="ru">RU</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="#contact">Консультація</a></button>
+    </div>
+  </div>
+  <!-- end header -->
+</header>

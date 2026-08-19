@@ -1,0 +1,141 @@
+import * as commonFunctions from "./modules/functions.js";
+import { initAccordionFAQ } from "./modules/accordeonFAQ.js";
+
+commonFunctions.isWebp();
+
+document.addEventListener("DOMContentLoaded", () => {
+  "use strict";
+
+  // Универсальная функция выпадающих меню (ТОЛЬКО ПО КЛИКУ)
+  function initDropdown(parentSelector, buttonSelector, submenuSelector) {
+    const menuItems = document.querySelectorAll(parentSelector);
+
+    if (!menuItems.length) return;
+
+    const closeMenu = (item) => {
+      const btn = item.querySelector(buttonSelector);
+      const submenu = item.querySelector(submenuSelector);
+
+      if (btn && submenu) {
+        btn.setAttribute("aria-expanded", "false");
+        submenu.setAttribute("hidden", "");
+      }
+    };
+
+    const openMenu = (item) => {
+      const btn = item.querySelector(buttonSelector);
+      const submenu = item.querySelector(submenuSelector);
+
+      if (btn && submenu) {
+        btn.setAttribute("aria-expanded", "true");
+        submenu.removeAttribute("hidden");
+      }
+    };
+
+    menuItems.forEach((item) => {
+      const btn = item.querySelector(buttonSelector);
+
+      if (!btn) return;
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+
+        const isOpen = btn.getAttribute("aria-expanded") === "true";
+
+        // Закрываем остальные меню этой группы
+        menuItems.forEach((otherItem) => {
+          if (otherItem !== item) {
+            closeMenu(otherItem);
+          }
+        });
+
+        if (isOpen) {
+          closeMenu(item);
+        } else {
+          openMenu(item);
+        }
+      });
+    });
+
+    // Клик вне меню
+    document.addEventListener("click", (e) => {
+      menuItems.forEach((item) => {
+        if (!item.contains(e.target)) {
+          closeMenu(item);
+        }
+      });
+    });
+
+    // ESC
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        menuItems.forEach(closeMenu);
+      }
+    });
+  }
+
+  // ==========================
+  // Выпадающие меню
+  // ==========================
+
+  // Десктопное меню
+  initDropdown(".header__menu-link.link-has-child", ".header__menu-dropdown", ".header__submenu");
+
+  // Языки
+  initDropdown(".header__lang-panel", ".header__lang-toggle", ".header__lang-list");
+
+  // Мобильное меню
+  initDropdown(".mobile-menu__nav-link.link-has-child", ".mobile-menu__nav-dropdown", ".mobile-menu__submenu-links");
+
+  // ==========================
+  // Бургер
+  // ==========================
+
+  const burger = document.querySelector(".burger");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  if (burger && mobileMenu) {
+    const mobileMenuLinks = mobileMenu.querySelectorAll('a[href*="#"]');
+    const mobileDropdowns = mobileMenu.querySelectorAll(".mobile-menu__nav-link.link-has-child");
+
+    function closeMobileMenu() {
+      burger.classList.remove("active");
+      burger.setAttribute("aria-expanded", "false");
+
+      mobileMenu.hidden = true;
+      document.body.classList.remove("menu-open");
+
+      // Закрываем все подменю
+      mobileDropdowns.forEach((item) => {
+        const btn = item.querySelector(".mobile-menu__nav-dropdown");
+        const submenu = item.querySelector(".mobile-menu__submenu-links");
+
+        if (btn && submenu) {
+          btn.setAttribute("aria-expanded", "false");
+          submenu.setAttribute("hidden", "");
+        }
+      });
+    }
+
+    burger.addEventListener("click", () => {
+      const isOpen = burger.getAttribute("aria-expanded") === "true";
+
+      if (isOpen) {
+        closeMobileMenu();
+      } else {
+        burger.classList.add("active");
+        burger.setAttribute("aria-expanded", "true");
+
+        mobileMenu.hidden = false;
+        document.body.classList.add("menu-open");
+      }
+    });
+
+    mobileMenuLinks.forEach((link) => {
+      link.addEventListener("click", closeMobileMenu);
+    });
+  }
+
+  // Запуск
+  initAccordionFAQ();
+});

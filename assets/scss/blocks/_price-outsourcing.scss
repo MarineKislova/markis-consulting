@@ -1,0 +1,102 @@
+@use "../utils/_mixins" as mh;
+
+.price-outsourcing {
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+  }
+
+  &__title {
+  }
+
+  &__subtitle {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0px;
+    gap: 8px;
+    text-align: justify;
+    line-height: 1.5;
+    font-weight: 600;
+
+    p {
+      &:last-child {
+        text-align: center;
+      }
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    @include mh.adaptiv-value("padding-top", 20, 10, 0);
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--accentColor);
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+    background-color: #f8f2eb;
+    background-color: var(--accentColorSecond);
+    padding: 16px;
+    border-radius: 16px;
+    gap: 16px;
+  }
+
+  &__card-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  &__card-subtitle {
+    line-height: 1.3;
+    border-bottom: 1px solid var(--button);
+    padding-bottom: 16px;
+  }
+
+  &__card-price {
+    font-weight: 600;
+    border-bottom: 1px solid var(--button);
+    padding-bottom: 16px;
+  }
+
+  &__card-points {
+    line-height: 1.3;
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      list-style: none;
+      padding-left: 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 18px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.3em;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: var(--accentColor);
+      }
+    }
+  }
+
+  &__card-btn {
+    margin-top: auto;
+    max-width: 50%;
+    align-self: center;
+  }
+}
+.h2 {
+}
+.li {
+}
+.btn {
+}

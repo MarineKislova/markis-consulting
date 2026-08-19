@@ -1,0 +1,385 @@
+@use "../utils/_mixins" as mh;
+
+.header {
+  padding: 10px; //!макет
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px; //!макет
+    font-size: 18px; //!
+    box-shadow: 0px 3px 5px #0000;
+  }
+
+  &__logo {
+    display: flex;
+    align-self: center;
+    font-family: "Playfair Display";
+    color: #443030;
+    text-align: center;
+    font-size: 20px;
+    width: 200px;
+
+    img {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    align-self: center;
+  }
+
+  &__menu {
+    display: flex;
+    justify-content: space-between;
+    width: 600px; //!макет
+  }
+
+  &__menu-link {
+    position: relative;
+    &:hover {
+      color: palevioletred; //!макет
+    }
+  }
+
+  &__menu-dropdown {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+
+    // стрелка вниз через after
+    &::after {
+      content: "";
+      display: inline-block;
+      margin-left: 6px; //!макет
+      border-left: 4px solid transparent; //!макет
+      border-right: 4px solid transparent; //!макет
+      border-top: 5px solid currentColor; // Цвет подстроится под текст
+      transition: transform 0.3s ease;
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__submenu {
+    position: absolute;
+    top: 150%;
+    left: 0;
+    max-width: max-content;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
+    background-color: rgba(204, 200, 200, 0.81);
+    backdrop-filter: blur(12px);
+  }
+
+  &__submenu-links {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 20px; //!макет
+    width: 100px; //!макет
+    // background: #F7F3EA; //!макет
+    // color: #000; //!макет
+
+    border-radius: 8px; //!макет
+    gap: 10px; //!макет
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    z-index: 1000;
+
+    &:not([hidden]) {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+
+  &__submenu-link {
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(68, 68, 68, 0.3); //!макет
+    color: #000;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 20px; //!макет
+  }
+
+  &__lang-panel {
+    position: relative;
+    display: flex;
+    gap: 5px;
+
+    // JS-ховер обрабатывается кодом, но для надежности на десктопе
+    // и для красивого поворота стрелочки/показа списка завязываемся на aria-expanded и :not([hidden])
+    &:hover,
+    &[aria-expanded="true"] {
+      .header__lang-toggle::after {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  // Наша кнопка текущего языка (бывший .header__lang-item.active-lang)
+  &__lang-toggle {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 5px 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    font-weight: bold; //!макет
+    text-transform: uppercase; //!макет
+    @include mh.adaptiv-value("font-size", 18, 13, 0); //!макет
+
+    // Ваша стрелка через after
+    &::after {
+      content: "";
+      display: inline-block;
+      margin-left: 6px;
+      border-left: 4px solid transparent;
+      border-right: 4px solid transparent;
+      border-top: 5px solid currentColor;
+      transition: transform 0.3s ease;
+    }
+  }
+
+  &__lang-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 100%;
+    margin: 0;
+    padding: 5px 0;
+    list-style: none;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); //!макет
+    z-index: 50;
+
+    // Анимация скрытия/появления (ваша база)
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+
+    // СВЯЗКА С JS: когда скрипт убирает атрибут hidden, плавно проявляем список
+    &:not([hidden]) {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+
+  &__lang-item {
+    padding: 0; // Сбрасываем лишнее, так как отступы теперь внутри ссылок
+    font-weight: 500;
+    @include mh.adaptiv-value("font-size", 18, 13, 0); //!макет
+
+    // Ссылки внутри списка (полностью ваши стили)
+    a {
+      display: block;
+      padding: 8px 15px;
+      text-decoration: none;
+      color: inherit;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.05); //!макет
+      }
+    }
+  }
+
+  &__btn {
+  }
+}
+.link-has-child {
+}
+.active-lang {
+}
+.btn {
+}
+
+/* burger menu */
+.burger {
+  display: none;
+  position: relative;
+  z-index: 2050;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 32px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  // //прижимаем вправо, если бургер посередине
+  // margin-left: auto;
+  // transition: transform 0.3s ease;
+
+  span {
+    height: 2px;
+    width: 80%;
+    transform: scale(1);
+    background: #000;
+    transition: all 0.3s ease;
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: #000; //!макет
+    transition: all 0.3s ease 0s;
+  }
+
+  &::before {
+    top: 0;
+  }
+
+  &::after {
+    bottom: 0;
+  }
+
+  //add active class for animation burger icon
+  // &.active span in CSS will be without space (.burger.active)
+  // .active span in CSS will be with space (.burger. active)
+  &.active {
+    //прижимаем вправо, если бургер посередине
+    position: fixed;
+    right: 20px;
+    top: 40px;
+    transition: transform 0.3s ease;
+    span {
+      transform: scale(0);
+    }
+  }
+  //add active class for animation burger lines
+  &.active::before {
+    top: 50%;
+    transform: rotate(-45deg) translate(0, -50%);
+  }
+  &.active::after {
+    bottom: 50%;
+    transform: rotate(45deg) translate(0, 50%);
+  }
+}
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(248, 248, 248, 0.9); //!макет
+  padding: 50px 20px 40px; //!макет
+  overflow-y: auto;
+  z-index: 2000;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+
+  &:not([hidden]) {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &__nav {
+  }
+
+  &__nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; //!макет
+    font-size: 20px; //!макет
+  }
+
+  &__nav-link {
+    padding-bottom: 15px; //!макет
+    border-bottom: 1px solid rgba(119, 119, 119, 0.3); //!макет
+
+    &:hover {
+      > a,
+      > .mobile-menu__nav-dropdown {
+        color: rgb(41, 37, 38) !important; //!макет
+      }
+    }
+  }
+
+  &__nav-dropdown {
+    padding-left: 20px; //!макет
+
+    // стрелка вниз через after
+    &::after {
+      content: "";
+      display: inline-block;
+      margin-left: 6px; //!макет
+      border-left: 4px solid transparent; //!макет
+      border-right: 4px solid transparent; //!макет
+      border-top: 5px solid currentColor; // Цвет подстроится под текст
+      transition: transform 0.3s ease;
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__submenu-links {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 15px;
+
+    // Анимация плавного «выезда» списка вниз в мобилке
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    transition: all 0.3s ease;
+
+    &:not([hidden]) {
+      margin-top: 15px;
+      max-height: 500px; // Достаточно большое значение с запасом
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  &__submenu-link {
+    font-size: 20px; //!макет
+  }
+}
+.link-has-child {
+}
+
+@media (max-width: 1150px) {
+  .header__nav {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+}

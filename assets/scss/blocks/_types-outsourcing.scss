@@ -1,0 +1,31 @@
+@use "../utils/_mixins" as mh;
+
+.types-outsourcing {
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+
+    h2 {
+      padding: 20px 10px;
+    }
+
+  }
+
+  &__cards {
+    display: flex;
+    flex-direction: column;
+    @include mh.adaptiv-value("gap", 30, 15, 0);
+  }
+
+  &__card {
+    text-align: justify;
+    line-height: 28px;
+
+    h3 {
+      padding: 10px;
+    }
+
+    span {
+      font-weight: 700;
+    }
+  }
+}

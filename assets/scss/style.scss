@@ -1,0 +1,76 @@
+//утилиты
+@use "utils/_reset.scss" as *;
+@use "utils/_mixins" as mSt;
+@use "utils/_settings.scss" as setSt;
+@use "utils/_variable.scss" as varSt;
+
+// блоки
+@use "blocks/_header.scss";
+@use "blocks/_hero.scss";
+@use "blocks/_types-outsourcing.scss";
+@use "blocks/_why-outsourcing.scss";
+@use "blocks/_forWho-outsourcing.scss";
+@use "blocks/_price-outsourcing.scss";
+@use "blocks/_howWorking-outsourcing.scss";
+@use "blocks/_howProvided-outsourcing.scss";
+@use "blocks/_accordion-faq.scss";
+
+
+html,
+body {
+  height: 100%;
+}
+
+.wrapper {
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: #fdf9f0;
+  height: 10000px;
+}
+.content {
+  flex: 1 1 auto;
+}
+
+[class*="__container"] {
+  max-width: 1440px;
+  margin: 0 auto;
+  // background-color: #F7F3EA;
+}
+
+.btn {
+  background-color: var(--button);
+  color: #f7f3ea;
+  padding: 13px 20px;
+  border-radius: 16px;
+  font-weight: 500;
+  font-family: "Inter";
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
+
+  &:hover {
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.8);
+  }
+}
+
+.h2 {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: "Inter";
+  text-align: center;
+  color: var(--button);
+  padding: 20px 10px;
+}
+.h3 {
+  font-size: 22px;
+  font-weight: 500;
+  font-family: "Inter";
+  line-height: 1.5;
+}
+
+.h4 {
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Inter";
+  line-height: 1.5;
+}
