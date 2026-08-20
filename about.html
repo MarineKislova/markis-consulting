@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+
+
+  <!-- icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20260820165058">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20260820165058"
+    rel="stylesheet"
+  />
+
+  <!-- скрипты  -->
+   <script src="https://www.google.com/recaptcha/api.js?_v=20260820165058" async defer></script>
+
+  <!-- style -->
+  <link rel="stylesheet" href="css/style.min.css?_v=20260820165058" />
+  <title>Маркіс Консалтинг | Бухгалтерський супровід</title>
+</head>
+
+
+  <body>
+    <div class="wrapper">
+      <main class="content">
+        <header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo"></picture></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/">Головна</a></li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Послуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="#">One</a></li>
+              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Products</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="#">One</a></li>
+              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link"><a href="about.html">Про нас</a></li>
+        <li class="header__menu-link"><a href="/#contact">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="/">Головна</a></li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Послуги</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Products</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link"><a href="about.html">Про нас</a></li>
+          <li class="mobile-menu__nav-link"><a href="/#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <!-- Сделали кнопкой, добавили aria-атрибуты -->
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">UA</button>
+
+        <!-- Добавили hidden по умолчанию -->
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </li>
+          <li class="header__lang-item">
+            <a href="/ru/" hreflang="ru" lang="ru">RU</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="#contact">Консультація</a></button>
+    </div>
+  </div>
+  <!-- end header -->
+</header>
+
+        <!--  -->
+      </main>
+      <!--  -->
+      <footer>
+  <p>markis-consulting</p>
+</footer> <button class="scroll-top" id="scrollTop" aria-label="Вгору">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+  </svg>
+</button>
+    </div>
+
+    <script src="js/app.min.js?_v=20260820165058"></script>
+  </body>
+</html>
