@@ -13,12 +13,18 @@
 @use "blocks/_price-outsourcing.scss";
 @use "blocks/_howWorking-outsourcing.scss";
 @use "blocks/_howProvided-outsourcing.scss";
+@use "blocks/_contact-outsourcing.scss";
 @use "blocks/_accordion-faq.scss";
 
+// части
 
 html,
 body {
   height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 .wrapper {
@@ -27,7 +33,7 @@ body {
   display: flex;
   flex-direction: column;
   background-color: #fdf9f0;
-  height: 10000px;
+  // height: 50000px;
 }
 .content {
   flex: 1 1 auto;
@@ -36,6 +42,8 @@ body {
 [class*="__container"] {
   max-width: 1440px;
   margin: 0 auto;
+  padding-left: 10px;
+  padding-right: 10px;
   // background-color: #F7F3EA;
 }
 
@@ -73,4 +81,105 @@ body {
   font-weight: 500;
   font-family: "Inter";
   line-height: 1.5;
+}
+
+.scroll-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: rgba(186, 90, 90, 0.8); // Твій акцентний синій
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 1000;
+
+  // Початковий стан (прихована)
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+
+  &._active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  &:hover {
+    background-color: rgba(255, 0, 0, 0.8);
+    box-shadow: 0 5px 15px rgba(195, 17, 12, 0.3);
+  }
+
+  @media (max-width: 768px) {
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.form-group {
+  position: relative;
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 20px 15px 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    resize: none;
+    background: #fff;
+
+    &:focus {
+      border-color: var(--colorLinksActive);
+    }
+  }
+
+  textarea {
+    min-height: 100px;
+  }
+
+  label {
+    position: absolute;
+    left: 15px;
+    top: 18px;
+    font-size: 16px;
+    color: #777;
+    pointer-events: none;
+    transition: 0.2s ease;
+    background: #fff;
+    padding: 0 5px;
+  }
+
+  input:focus + label,
+  input:not(:placeholder-shown) + label,
+  textarea:focus + label,
+  textarea:not(:placeholder-shown) + label {
+    top: 6px;
+    font-size: 12px;
+    color: var(--colorText);
+  }
+}
+
+#service-modal {
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid #ccc;
+}
+
+.form-captcha {
+  display: flex !important;
+  width: 100%;
+}
+
+.g-recaptcha {
+  align-self: center;
 }

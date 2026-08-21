@@ -19,7 +19,7 @@
       font-weight: 500;
       text-align: center;
       max-width: 500px;
-      line-height: 50px;
+      line-height: 1.5;
     }
 
     h3 {
@@ -28,23 +28,51 @@
       color: #845003;
       text-align: center;
       max-width: 600px;
-      line-height: 40px;
+      line-height: 1.4;
+    }
+  }
+
+  &__lead {
+    background-color: rgba(221, 196, 171, 0.8);
+    backdrop-filter: blur(2px) saturate(180%);
+    color: #2d2d2c;
+    padding: 13px 20px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-family: "Inter";
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
+    width: 180px;
+    align-self: center;
+
+    &:hover {
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.8);
+    }
+
+    @media (min-width: 990px) {
+      display: none;
     }
   }
 
   &__cards {
     display: flex;
-    flex-wrap: wrap;
+    // flex-wrap: wrap;
     justify-content: space-between;
-    gap: 20px;
     max-width: 600px;
+
+    @media (max-width: 990px) {
+      display: none;
+    }
   }
 
   &__card {
-    max-width: 100px;
+    width: 70px;
     text-align: center;
-    line-height: 20px;
+    line-height: 1.2;
     font-weight: 600;
 
+    img {
+      width: 100%;
+      object-fit: contain;
+    }
   }
 }

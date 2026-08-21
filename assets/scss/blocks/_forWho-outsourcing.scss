@@ -14,6 +14,8 @@
     grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
     gap: 24px;
     @include mh.adaptiv-value("padding-top", 20, 10, 0);
+    @include mh.adaptiv-value("padding-bottom", 100, 10, 0);
+
   }
 
   &__card {
@@ -52,9 +54,12 @@
 
   &__lead {
     display: flex;
-    @include mh.adaptiv-value("padding-top", 20, 10, 0);
+    @include mh.adaptiv-value("padding", 50, 10, 0);
     align-items: center;
     gap: 24px;
+    border-top: 1px solid var(--button);
+    border-bottom: 1px solid var(--button);
+    box-shadow: 1px 3px 5px rgba(186, 90, 90, 0.51);
 
     @media (max-width: 989px) {
       flex-direction: column;

@@ -7,21 +7,31 @@
     h2 {
       padding: 20px 10px;
     }
-
   }
 
   &__cards {
     display: flex;
-    flex-direction: column;
     @include mh.adaptiv-value("gap", 30, 15, 0);
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }
 
   &__card {
     text-align: justify;
     line-height: 28px;
+    border: 1px solid var(--accentColorSecond);
+    background-color: #f8f2eb;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+    padding: 10px;
+    text-indent: 7%;
+    max-width: 400px;
+    margin: 0px auto;
 
     h3 {
       padding: 10px;
+      text-indent: 0%;
+      text-align: center;
     }
 
     span {

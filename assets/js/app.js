@@ -138,4 +138,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Запуск
   initAccordionFAQ();
+
+  //скролл кнопка
+  const scrollTopBtn = document.getElementById("scrollTop");
+
+  if (document.getElementById("scrollTop")) {
+    window.addEventListener("scroll", () => {
+      if (window.pageYOffset > 500) {
+        scrollTopBtn.classList.add("_active");
+      } else {
+        scrollTopBtn.classList.remove("_active");
+      }
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    });
+  }
 });
