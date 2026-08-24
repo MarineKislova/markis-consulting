@@ -3,6 +3,7 @@
 .hero {
   background: url(../../img/hero.png) center center / cover no-repeat;
   width: 100%;
+  box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
 
   &__container {
     display: flex;

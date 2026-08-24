@@ -1,0 +1,56 @@
+@use "../utils/_mixins" as mh;
+
+.whatImportant {
+  &__container {
+  }
+
+  &__title {
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    @include mh.adaptiv-value("padding-top", 20, 10, 0);
+    @include mh.adaptiv-value("padding-bottom", 50, 10, 0);
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #f9e9c6;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+    background-color: #f8f2eb;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  &__card-title {
+    display: flex;
+    gap: 10px;
+    font-weight: 600;
+    @include mh.adaptiv-value("padding", 5, 5, 0);
+  }
+
+  &__card-text {
+    @include mh.adaptiv-value("padding-top", 20, 10, 0);
+    text-align: justify;
+    line-height: 1.4;
+  }
+}
+
+.fa-solid {
+  color: var(--button);
+}
+.fa-magnifying-glass {
+}
+.fa-layer-group {
+}
+.fa-comments {
+}
+.fa-shield-halved {
+}

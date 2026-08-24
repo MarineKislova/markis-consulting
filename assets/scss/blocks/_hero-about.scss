@@ -1,0 +1,55 @@
+@use "../utils/_mixins" as mh;
+
+.hero-about {
+  background-color: #eeeded;
+  box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+  &__container {
+    display: flex;
+    @include mh.adaptiv-value("padding", 50, 30, 0);
+    @include mh.adaptiv-value("gap", 50, 30, 0);
+
+    @media (max-width: 990px) {
+      flex-direction: column;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__text-title {
+    font-size: 36px;
+    font-family: "Playfair Display";
+    color: #845003;
+    font-weight: 500;
+    text-align: center;
+    // max-width: 500px;
+    line-height: 1.5;
+  }
+
+  &__text-about {
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+    font-family: "Playfair Display";
+    text-indent: 3%;
+    gap: 16px;
+    line-height: 1.5;
+    text-align: justify;
+  }
+
+  &__img {
+    display: flex;
+    align-self: center;
+    max-width: 500px;
+
+    img {
+      width: 100%;
+      object-fit: contain;
+      border-radius: 5px;
+      box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
+    }
+  }
+}
