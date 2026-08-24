@@ -1,0 +1,79 @@
+@use "../utils/_mixins" as mh;
+
+.whatYouGet {
+  background-color: #fbf5ed;
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+  }
+
+  &__subtitle {
+    align-self: center;
+
+    @media (max-width: 768px) {
+      text-align: justify;
+    }
+  }
+
+  &__body {
+    display: flex;
+    padding-top: 24px;
+    align-self: center;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  &__img {
+    max-width: 400px;
+
+    img {
+      width: 80%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  &__right {
+  }
+
+  &__list-title {
+    display: flex;
+    align-self: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    font-weight: 500;
+  }
+
+  &__list {
+    align-self: center;
+    line-height: 1.6;
+
+    li {
+      position: relative;
+      padding-left: 18px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.65em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--button);
+      }
+    }
+  }
+}
+.h2 {
+}
+.h3 {
+}
