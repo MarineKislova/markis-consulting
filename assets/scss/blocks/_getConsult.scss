@@ -1,0 +1,56 @@
+@use "../utils/_mixins" as mh;
+
+.getConsult {
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+  }
+
+  &__title {
+  }
+
+  &__body {
+    display: flex;
+    gap: 24px;
+
+    @media (max-width: 768px) {
+      flex-direction: column-reverse;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  &__text {
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  &__btns {
+    display: flex;
+    gap: 24px;
+  }
+
+  &__btn {
+  }
+
+  &__right {
+    display: flex;
+    justify-content: center;
+    img {
+      width: 50%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+  }
+}
+.h2 {
+}
+.btn {
+}
