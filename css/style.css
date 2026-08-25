@@ -1617,14 +1617,14 @@ h6 {
 
 .helpUnderstand {
   margin-top: calc(25px + 50 * (100vw - 320px) / (1920 - 320));
-}
-
-.helpUnderstand__container {
-  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
   border-top: 1px solid var(--button);
   border-bottom: 1px solid var(--button);
   -webkit-box-shadow: 1px 3px 5px rgba(186, 90, 90, 0.51);
           box-shadow: 1px 3px 5px rgba(186, 90, 90, 0.51);
+}
+
+.helpUnderstand__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
 }
 
 .helpUnderstand__text {
@@ -1639,6 +1639,62 @@ h6 {
       -ms-flex-align: center;
           align-items: center;
   gap: 24px;
+}
+
+.getConsult__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+}
+
+.getConsult__body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 24px;
+}
+
+.getConsult__left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 24px;
+}
+
+.getConsult__text {
+  text-align: center;
+  line-height: 1.5;
+}
+
+.getConsult__btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 24px;
+}
+
+.getConsult__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.getConsult__right img {
+  width: 50%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  border-radius: 50%;
 }
 
 html,
@@ -1685,6 +1741,7 @@ html {
   font-family: "Inter";
   -webkit-box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
           box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
+  text-align: center;
 }
 
 .btn:hover {
@@ -1919,6 +1976,19 @@ html {
     -webkit-box-direction: normal;
         -ms-flex-direction: column;
             flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+
+  .getConsult__body {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
     -webkit-box-pack: center;
         -ms-flex-pack: center;
             justify-content: center;
