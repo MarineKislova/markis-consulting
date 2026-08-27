@@ -1,6 +1,7 @@
 @use "../utils/_mixins" as mh;
 
 .types-outsourcing {
+  display: none;
   &__container {
     @include mh.adaptiv-value("padding", 20, 10, 0);
 

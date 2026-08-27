@@ -1,0 +1,14 @@
+@use "../utils/_mixins" as mh;
+
+.intro-outsourcing {
+  &__container {
+    @include mh.adaptiv-value("padding-top", 50, 15, 0);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    font-weight: 500;
+    font-style: oblique;
+  }
+}
