@@ -625,6 +625,10 @@ h6 {
      object-fit: contain;
 }
 
+.types-outsourcing {
+  display: none;
+}
+
 .types-outsourcing__container {
   padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
 }
@@ -664,6 +668,177 @@ h6 {
 
 .types-outsourcing__card span {
   font-weight: 700;
+}
+
+.intro-outsourcing__container {
+  padding-top: calc(15px + 35 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  text-align: justify;
+  font-weight: 500;
+  font-style: oblique;
+}
+
+.servise-outsourcing__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+}
+
+.servise-outsourcing__body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 24px;
+}
+
+.servise-outsourcing__left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 12px;
+  width: 65%;
+}
+
+.servise-outsourcing__left-img {
+  width: 100%;
+  height: 150px;
+}
+
+.servise-outsourcing__left-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center bottom;
+     object-position: center bottom;
+  border-radius: 5px;
+  -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
+          box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
+}
+
+.servise-outsourcing__left-body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 12px;
+}
+
+.servise-outsourcing__left-left {
+  line-height: 1.3;
+}
+
+.servise-outsourcing__left-left li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.servise-outsourcing__left-left li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.servise-outsourcing__left-right {
+  line-height: 1.3;
+}
+
+.servise-outsourcing__left-right li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.servise-outsourcing__left-right li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.servise-outsourcing__left-btn {
+  width: 200px;
+  margin-top: auto;
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+}
+
+.servise-outsourcing__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  width: 35%;
+  display: flex;
+  gap: 12px;
+}
+
+.servise-outsourcing__right-img {
+  width: 100%;
+  height: 150px;
+}
+
+.servise-outsourcing__right-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center left;
+     object-position: center left;
+  border-radius: 5px;
+  -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
+          box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
+}
+
+.servise-outsourcing__right-list {
+  line-height: 1.3;
+}
+
+.servise-outsourcing__right-list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.servise-outsourcing__right-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.servise-outsourcing__right-btn {
+  width: 200px;
+  margin-top: auto;
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
 }
 
 .why-outsourcing__container {
@@ -941,7 +1116,7 @@ h6 {
 
 .price-outsourcing__card-btn {
   margin-top: auto;
-  max-width: 50%;
+  max-width: 60%;
   -ms-flex-item-align: center;
       -ms-grid-row-align: center;
       align-self: center;
@@ -1921,6 +2096,21 @@ html {
     display: none;
   }
 
+  .servise-outsourcing__body {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+
+  .servise-outsourcing__left {
+    width: 100%;
+  }
+
+  .servise-outsourcing__right {
+    width: 100%;
+  }
+
   .no-webp .contact-outsourcing__container {
     background: url(../../img/contact-removebg-preview.png) left bottom/auto 70% no-repeat; }
 
@@ -1953,6 +2143,13 @@ html {
 }
 
 @media (max-width: 768px) {
+  .servise-outsourcing__left-body {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+
   .whoWeHelp__cards-top {
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
