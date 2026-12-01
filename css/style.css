@@ -100,6 +100,12 @@ h6 {
   padding: 10px;
   -webkit-box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
           box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgb(253, 249, 240);
 }
 
 .header__container {
@@ -230,8 +236,10 @@ h6 {
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
           justify-content: space-between;
-  padding-top: 20px;
-  width: 100px;
+  padding: 20px;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
   border-radius: 8px;
   gap: 10px;
   opacity: 0;
@@ -258,6 +266,14 @@ h6 {
   padding-bottom: 10px;
   border-bottom: 1px solid rgba(68, 68, 68, 0.3);
   color: #000;
+}
+
+.header__submenu-link:hover {
+  color: var(--button) !important;
+  font-weight: 500;
+  -webkit-transform: scale(1.1);
+      -ms-transform: scale(1.1);
+          transform: scale(1.1);
 }
 
 .header__actions {
@@ -539,6 +555,164 @@ h6 {
   font-size: 20px;
 }
 
+.footer {
+  padding: 10px;
+  -webkit-box-shadow: 0px -3px 5px rgba(0, 0, 0, 0.51);
+          box-shadow: 0px -3px 5px rgba(0, 0, 0, 0.51);
+  background-color: #f8f2eb;
+  margin-bottom: 16px;
+}
+
+.footer_copyright {
+  font-size: 16px;
+  padding: 16px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.footer__resume {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin: 0 auto;
+  font-size: 18px;
+  padding: 16px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.5;
+  max-width: 1200px;
+}
+
+.footer__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 16px;
+  display: -ms-grid;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.footer__column {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.footer__logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+  font-family: "Playfair Display";
+  color: #443030;
+  text-align: center;
+  font-size: 20px;
+  width: 200px;
+}
+
+.footer__logo img {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.footer__column-programs {
+  padding: 16px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer__column-text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.footer__column-title {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 14px;
+}
+
+.footer__column-social {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.footer__column-socialIcons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 200px;
+  gap: 25px;
+}
+
+.footer__column-facebook:hover {
+  -webkit-transform: scale(1.5);
+      -ms-transform: scale(1.5);
+          transform: scale(1.5);
+}
+
+.footer__column-instagram:hover {
+  -webkit-transform: scale(1.5);
+      -ms-transform: scale(1.5);
+          transform: scale(1.5);
+}
+
+.footer__column-message {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+  font-size: 24px;
+  padding: 16px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 200px;
+}
+
+.fa-whatsapp:hover {
+  -webkit-transform: scale(1.5);
+      -ms-transform: scale(1.5);
+          transform: scale(1.5);
+}
+
+.fa-viber:hover {
+  -webkit-transform: scale(1.5);
+      -ms-transform: scale(1.5);
+          transform: scale(1.5);
+}
+
 .no-webp .hero {
   background: url(../../img/hero.png) center center/cover no-repeat; }
 
@@ -546,6 +720,7 @@ h6 {
   width: 100%;
   -webkit-box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
           box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+  padding-top: 50px;
 }
 
 .hero__container {
@@ -772,6 +947,14 @@ h6 {
   height: 7px;
   border-radius: 50%;
   background-color: var(--button);
+}
+
+.servise-outsourcing__bottom {
+  padding: 15px;
+  line-height: 1.5;
+  text-align: center;
+  font-weight: 600;
+  font-size: 24px;
 }
 
 .servise-outsourcing__left-btn {
@@ -1872,6 +2055,189 @@ h6 {
   border-radius: 50%;
 }
 
+.no-webp .fophero {
+  background: url(../../img/hero.png) center center/cover no-repeat; }
+
+.fophero {
+  width: 100%;
+  -webkit-box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+          box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+  padding-top: 50px;
+}
+
+.fophero__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: calc(30px + 20 * (100vw - 320px) / (1920 - 320));
+  gap: calc(30px + 20 * (100vw - 320px) / (1920 - 320));
+}
+
+.fophero__container h1 {
+  padding-left: 5%;
+  font-size: 36px;
+  font-family: "Playfair Display";
+  color: #845003;
+  font-weight: 500;
+  text-align: center;
+  max-width: 500px;
+  line-height: 1.5;
+}
+
+.fopintro__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.fopforwho__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.fopforwho__list {
+  line-height: 1.5;
+}
+
+.fopforwho__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.fopforwho__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.no-webp .fopsuprovid__container {
+  background: url(../../img/forWho-outsourcing-removebg-preview.png) right no-repeat; }
+
+.fopsuprovid__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.fopsuprovid__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.fopsuprovid__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.fopperehod__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  max-width: 500px;
+  -ms-grid-column-align: center;
+      justify-self: center;
+}
+
+.fopperehod__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.fopperehod__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.fopcall {
+  margin-bottom: 20px;
+}
+
+.no-webp .fopcall__container {
+  background: url(../../img/contact-removebg-preview.png) right bottom/auto 70% no-repeat; }
+
+.fopcall__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.fopcall__subtitle {
+  color: var(--accentColor);
+}
+
+.fopcall__phone {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.fopcall__message {
+  font-size: 36px;
+}
+
 html,
 body {
   height: 100%;
@@ -2075,6 +2441,14 @@ html {
   }
 }
 
+@media (max-width: 1200px) {
+  .no-webp .fopsuprovid__container {
+    background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
+
+  .no-webp .fopcall__container {
+    background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
+}
+
 @media (max-width: 1150px) {
   .header__nav {
     display: none;
@@ -2123,6 +2497,14 @@ html {
     -webkit-box-direction: normal;
         -ms-flex-direction: column;
             flex-direction: column;
+  }
+
+  .fopsuprovid__container {
+    background: none;
+  }
+
+  .fopcall__container {
+    background: none;
   }
 }
 
@@ -2219,6 +2601,22 @@ html {
 .webp .howProvided-outsourcing__container { background: url(../../img/howProvided.webp) right center/auto 90% no-repeat; }
 
 .webp .contact-outsourcing__container { background: url(../../img/contact-removebg-preview.webp) left no-repeat; }
+
+.webp .fophero { background: url(../../img/hero.webp) center center/cover no-repeat; }
+
+.webp .fopsuprovid__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right no-repeat; }
+
+.webp .fopcall__container { background: url(../../img/contact-removebg-preview.webp) right bottom/auto 70% no-repeat; }
+
+@media (max-width: 1200px) {
+
+  .webp .fopsuprovid__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+}
+
+@media (max-width: 1200px) {
+
+  .webp .fopcall__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+}
 
 @media (max-width: 990px) {
 

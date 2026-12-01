@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" type="image/png" href="img/Logo_Favicon-removebg-preview.png">
+
+  <!-- icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261201170124">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261201170124"
+    rel="stylesheet"
+  />
+
+  <!-- скрипты  -->
+   <script src="https://www.google.com/recaptcha/api.js?_v=20261201170124" async defer></script>
+
+  <!-- style -->
+  <link rel="stylesheet" href="css/style.min.css?_v=20261201170124" />
+  <title>Маркіс Консалтинг | ФОП 3 група з ПДВ | Супровід</title>
+</head>
+
+  <body>
+    <div class="wrapper">
+      <main class="content">
+        <header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo"></picture></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/">Головна</a></li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Послуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="fopfirst.html">ФОП 1 група</a></li>
+              <li class="header__submenu-link"><a href="fopsecond.html">ФОП 2 група</a></li>
+              <li class="header__submenu-link"><a href="fopthird.html">ФОП 3 група без ПДВ</a></li>
+              <li class="header__submenu-link"><a href="fopthirdpdv.html">ФОП 3 група з ПДВ</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Products</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="#">One</a></li>
+              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link"><a href="about.html">Про нас</a></li>
+        <li class="header__menu-link"><a href="/#contact">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="/">Головна</a></li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Послуги</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="fopfirst.html">ФОП 1 група</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopsecond.html">ФОП 2 група</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthird.html">ФОП 3 група без ПДВ</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthirdpdv.html">ФОП 3 група з ПДВ</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Products</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link"><a href="about.html">Про нас</a></li>
+          <li class="mobile-menu__nav-link"><a href="/#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <!-- Сделали кнопкой, добавили aria-атрибуты -->
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">UA</button>
+
+        <!-- Добавили hidden по умолчанию -->
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </li>
+          <li class="header__lang-item">
+            <a href="/ru/" hreflang="ru" lang="ru">RU</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="#contact">Консультація</a></button>
+    </div>
+  </div>
+  <!-- end header -->
+</header>
+
+        <!--  -->
+        <div class="fophero">
+          <div class="fophero__container">
+            <h1>Бухгалтерський супровід ФОП 3 групи з ПДВ</h1>
+            <a class="hero__lead" href="#contact">Отримати консультацію</a>
+          </div>
+        </div>
+        <div class="main__container">
+          <div class="fopintro">
+            <div class="fopintro__container">
+              <p>
+                ФОП 3 групи з ПДВ — система оподаткування, яка підходить підприємцям, що працюють із платниками ПДВ, здійснюють торгівлю, виробничу діяльність або надають послуги з урахуванням вимог
+                податкового законодавства.
+              </p>
+              <p>
+                Третя група з ПДВ передбачає сплату єдиного податку за ставкою 3% від отриманого доходу та військового збору за ставкою 1%. Окрім єдиного податку, підприємець виконує зобов'язання з
+                ПДВ: складає та реєструє податкові накладні, веде облік податкових зобов'язань і податкового кредиту, подає щомісячну декларацію з ПДВ.
+              </p>
+            </div>
+          </div>
+          <div class="fopforwho">
+            <div class="fopforwho__container">
+              <div class="fopforwho__title h2">Кому підходить 3 група єдиного податку з ПДВ</div>
+
+              <div class="fopforwho__subtitle">
+                Третя група з ПДВ призначена для фізичних осіб-підприємців, які здійснюють діяльність у межах визначених Податковим кодексом України умов та зареєстровані платниками податку на додану
+                вартість.
+              </div>
+              <p>До цієї групи можуть належати підприємці, які:</p>
+              <ul class="fopforwho__list">
+                <li>Надають послуги юридичним особам, ФОП та фізичним особам.</li>
+                <li>Здійснюють торгівлю товарами та виробничу діяльність.</li>
+                <li>Працюють із контрагентами — платниками ПДВ.</li>
+                <li>Потребують формування податкового кредиту за придбаними товарами та послугами.</li>
+                <li>Працюють з українськими та іноземними замовниками.</li>
+                <li>Використовують працю найманих працівників без обмеження їх кількості.</li>
+                <li>Дотримуються встановлених вимог спрощеної системи оподаткування.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="fopsuprovid">
+            <div class="fopsuprovid__container">
+              <div class="fopsuprovid__title h2">Що входить до бухгалтерського супроводу ФОП 3 групи з ПДВ</div>
+              <div class="fopsuprovid__point h3">Ведення обліку доходів</div>
+              <ul class="fopsuprovid__list">
+                <li>Облік готівкових та безготівкових надходжень.</li>
+                <li>Перевірка банківських виписок.</li>
+                <li>Ведення обліку доходів і витрат за встановленою формою.</li>
+                <li>Опрацювання первинних документів.</li>
+                <li>Контроль правильності відображення господарських операцій.</li>
+                <li>Перевірка документів від постачальників та покупців.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Облік та адміністрування ПДВ</div>
+              <ul class="fopsuprovid__list">
+                <li>Контроль податкових зобов'язань та податкового кредиту.</li>
+                <li>Перевірка вхідних податкових накладних.</li>
+                <li>Складання податкових накладних та розрахунків коригування.</li>
+                <li>Контроль строків реєстрації податкових накладних в ЄРПН.</li>
+                <li>Перевірка правильності визначення бази оподаткування.</li>
+                <li>Контроль розрахунків із бюджетом за ПДВ.</li>
+                <li>Підготовка та подання щомісячної декларації з ПДВ.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Товарний облік</div>
+              <ul class="fopsuprovid__list">
+                <li>Організація та ведення обліку товарних запасів за встановленою формою.</li>
+                <li>Опрацювання прибуткових документів.</li>
+                <li>Контроль документального підтвердження походження товарів.</li>
+                <li>Відображення надходження та вибуття товарів.</li>
+                <li>Контроль залишків товарних запасів.</li>
+                <li>Консультації щодо оформлення або виписка первинних документів.</li>
+                <li>Дотримання вимог законодавства щодо товарного обліку.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Контроль податкових зобов'язань</div>
+              <ul class="fopsuprovid__list">
+                <li>Розрахунок єдиного податку за ставкою 3% від доходу.</li>
+                <li>Розрахунок військового збору за ставкою 1% від доходу.</li>
+                <li>Контроль нарахування та сплати ЄСВ.</li>
+                <li>Контроль строків сплати податків.</li>
+                <li>Перевірка стану розрахунків із бюджетом.</li>
+                <li>Контроль наявності податкової заборгованості та переплат.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Контроль обмежень</div>
+              <ul class="fopsuprovid__list">
+                <li>Контроль річного ліміту доходу.</li>
+                <li>Перевірка відповідності видів діяльності умовам третьої групи.</li>
+                <li>Контроль правильності визначення доходів, які включаються до оподаткування.</li>
+                <li>Контроль дотримання вимог щодо обліку доходів і витрат.</li>
+                <li>Консультації щодо можливих наслідків порушення умов спрощеної системи.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Податкова звітність</div>
+              <ul class="fopsuprovid__list">
+                <li>Підготовка квартальної декларації платника єдиного податку.</li>
+                <li>Підготовка щомісячної декларації з ПДВ.</li>
+                <li>Заповнення необхідних додатків.</li>
+                <li>Підготовка звітності з ЄСВ у складі податкової декларації відповідно до встановленої періодичності.</li>
+                <li>Подання звітності до податкової служби.</li>
+                <li>Контроль отримання квитанцій про прийняття звітності.</li>
+              </ul>
+              <div class="fopsuprovid__point h3">Консультаційна підтримка</div>
+              <ul class="fopsuprovid__list">
+                <li>Консультації з питань оподаткування та ведення обліку.</li>
+                <li>Роз'яснення щодо формування податкового кредиту та податкових зобов'язань.</li>
+                <li>Консультації щодо оформлення первинних документів.</li>
+                <li>Допомога у вирішенні питань щодо реєстрації податкових накладних.</li>
+                <li>Консультації щодо роботи з контрагентами та операцій з ПДВ.</li>
+                <li>Допомога у виборі системи оподаткування.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="fopperehod">
+            <div class="fopperehod__container">
+              <div class="fopperehod__title h2">Третя група з ПДВ має певні особливості, які можуть впливати на подальший розвиток бізнесу.</div>
+              <div class="fopperehod__point">Розглянути перехід на іншу систему оподаткування варто, якщо:</div>
+              <ul class="fopperehod__list">
+                <li>Дохід наближається до встановленого граничного обсягу для перебування на третій групі.</li>
+                <li>Планується суттєве розширення діяльності та збільшення обсягів господарських операцій</li>
+                <li>Виникає потреба працювати поза межами обмежень спрощеної системи оподаткування.</li>
+                <li>Планується здійснення видів діяльності, несумісних зі спрощеною системою.</li>
+                <li>Особливості господарської діяльності потребують переходу на загальну систему оподаткування.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="fopcall">
+            <div class="fopcall__container">
+              <div class="fopcall__title h2">Маєте запитання щодо бухгалтерського супроводу або хочете дізнатися вартість послуг?</div>
+              <div class="fopcall__subtitle">
+                Перший дзвінок — без зобов’язань. <br />
+                Розкажіть про свій бізнес — визначимо, як можемо вам допомогти.
+              </div>
+              <p>Зателефонуйте або напишіть</p>
+
+              <div class="fopcall__phone">
+                <a href="tel:+380685221952">+38 068 522 19 52</a>
+                <a href="tel:+380955221952">+38 095 522 19 52</a>
+              </div>
+              <div class="fopcall__message">
+                <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(34, 193, 145)"></i></a>
+                <a href="viber://chat?number=%2B380685221952">
+                  <i class="fa-brands fa-viber" style="color: rgb(122, 100, 188)"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!--  -->
+      <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__column">
+      <div class="footer__logo">
+        <a href="/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo" /></picture></a>
+      </div>
+
+      <div class="footer__column-programs">MEDOC · BAS · VCHASNO · PAPERLESS · CHECKBOX · ДІЯ</div>
+
+      <div class="footer__column-text"></div>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Послуги</p>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Години роботи</p>
+      <p class="footer__column-text">ПН - ПТ | 9.00 - 18.00 | для клієнтів по всій Україні</p>
+      <div class="footer__column-social">
+        <p class="footer__column-title">Ми в соціальних мережах</p>
+        <div class="footer__column-socialIcons">
+          <a class="footer__column-facebook" href="https://www.facebook.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/facebook.svg" alt="facebook" />
+          </a>
+          <a class="footer__column-instagram" href="https://www.instagram.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/instagram.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Зв'яжіться з нами</p>
+      <p class="footer__column-text">м. Харків</p>
+      <p class="footer__column-text"><a href="tel:+380685221952">+38 068 522 19 52</a></p>
+      <p class="footer__column-text"><a href="tel:+380955221952">+38 095 522 19 52</a></p>
+      <p class="footer__column-text"><a href="mailto:">markis.consulting@gmail.com</a></p>
+      <div class="footer__column-message">
+        <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(99, 230, 190)"></i></a>
+        <a href="viber://chat?number=%2B380685221952">
+          <i class="fa-brands fa-viber" style="color: rgb(177, 151, 252)"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__resume">
+    <p>МАРКІС КОНСАЛТИНГ — бухгалтерський супровід ФОП та ТОВ, ведення бухгалтерського й податкового обліку, розрахунок заробітної плати та кадровий облік.</p>
+    <p>Допомагаємо підприємцям і компаніям впевнено вести бізнес, своєчасно виконувати податкові зобов'язання та підтримувати порядок у фінансах і документах.</p>
+  </div>
+  <div class="footer_copyright">© <span id="footerYear"></span> МАРКІС КОНСАЛТИНГ. Усі права захищені.</div>
+</footer>
+ <button class="scroll-top" id="scrollTop" aria-label="Вгору">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+  </svg>
+</button>
+    </div>
+
+    <script src="js/app.min.js?_v=20261201170124"></script>
+  </body>
+</html>
