@@ -1,0 +1,125 @@
+@use "../utils/_mixins" as mh;
+
+.footer {
+  padding: 10px; //!макет
+  box-shadow: 0px -3px 5px rgba(0, 0, 0, 0.51);
+  background-color: #f8f2eb;
+  margin-bottom: 16px;
+
+  &_copyright {
+    font-size: 16px;
+    padding: 16px;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  &__resume {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    font-size: 18px;
+    padding: 16px;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.5;
+    max-width: 1200px;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    // &:nth-child(1){
+    //   max-width: 300px !important;
+    // }
+  }
+
+  &__logo {
+    display: flex;
+    align-self: center;
+    font-family: "Playfair Display";
+    color: #443030;
+    text-align: center;
+    font-size: 20px;
+    width: 200px;
+
+    img {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__column-programs {
+    padding: 16px;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  &__column-text {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  &__column-title {
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px;
+  }
+
+  &__column-social {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__column-socialIcons {
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    gap: 25px;
+  }
+
+  &__column-facebook {
+    &:hover {
+      transform: scale(1.5);
+    }
+  }
+
+  &__column-instagram {
+    &:hover {
+      transform: scale(1.5);
+    }
+  }
+
+  &__column-message {
+    display: flex;
+    gap: 10px;
+    font-size: 24px;
+    padding: 16px;
+    justify-content: center;
+    width: 200px;
+  }
+}
+.fa-brands {
+}
+.fa-whatsapp {
+  &:hover {
+    transform: scale(1.5);
+  }
+}
+.fa-viber {
+  &:hover {
+    transform: scale(1.5);
+  }
+}

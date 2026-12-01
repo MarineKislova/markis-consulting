@@ -3,6 +3,13 @@
 .header {
   padding: 10px; //!макет
   box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(253, 249, 240, 1);
+  // backdrop-filter: blur(5px) saturate(180%);
 
   &__container {
     display: flex;
@@ -89,8 +96,8 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding-top: 20px; //!макет
-    width: 100px; //!макет
+    padding: 20px; //!макет
+    width: max-content; //!макет
     // background: #F7F3EA; //!макет
     // color: #000; //!макет
 
@@ -115,6 +122,12 @@
     padding-bottom: 10px;
     border-bottom: 1px solid rgba(68, 68, 68, 0.3); //!макет
     color: #000;
+
+    &:hover {
+      color: var(--button) !important;
+      font-weight: 500;
+      transform: scale(1.1);
+    }
   }
 
   &__actions {

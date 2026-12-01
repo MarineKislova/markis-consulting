@@ -92,6 +92,14 @@
     }
   }
 
+  &__bottom {
+    padding: 15px;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 600;
+    font-size: 24px;
+  }
+
   &__left-btn {
     width: 200px;
     margin-top: auto;

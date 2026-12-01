@@ -158,4 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
+
+  //дата в футере
+  document.getElementById('footerYear').textContent = new Date().getFullYear();
 });
