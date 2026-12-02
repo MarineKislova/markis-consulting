@@ -1,6 +1,7 @@
 @use "../utils/_mixins" as mh;
 
 .fopperehod {
+
   &__container {
     @include mh.adaptiv-value("padding", 20, 10, 0);
     display: flex;
@@ -9,6 +10,7 @@
     line-height: 1.5;
     max-width: 500px;
     justify-self: center;
+    // justify-self: end;
   }
 
   &__title {
