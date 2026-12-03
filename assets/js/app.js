@@ -144,7 +144,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (document.getElementById("scrollTop")) {
     window.addEventListener("scroll", () => {
-      if (window.pageYOffset > 500) {
+      if (window.pageYOffset > 300) {
         scrollTopBtn.classList.add("_active");
       } else {
         scrollTopBtn.classList.remove("_active");
@@ -159,6 +159,46 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  //кнопка позвонить
+  const callWidget = document.getElementById("callWidget");
+  const callBtn = document.getElementById("callBtn");
+  const copyBtn = document.getElementById("copyPhone");
+  const phoneText = "+380991234567";
+
+  // Проверка на мобильное устройство (по ширине экрана и поддержке touch)
+  const isMobile = () => window.innerWidth <= 768 || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  callBtn.addEventListener("click", (e) => {
+    // Если мобильное устройство — не мешаем стандартному переходу по href="tel:..."
+    if (isMobile()) {
+      return;
+    }
+
+    // Если десктоп — отменяем звонок и показываем/скрываем плашку с номером
+    e.preventDefault();
+    callWidget.classList.toggle("is-open");
+  });
+
+  // Закрытие плашки при клике вне виджета
+  document.addEventListener("click", (e) => {
+    if (!callWidget.contains(e.target)) {
+      callWidget.classList.remove("is-open");
+    }
+  });
+
+  // Копирование номера в буфер обмена (бонус для десктопа)
+  copyBtn.addEventListener("click", () => {
+    navigator.clipboard.writeText(phoneText).then(() => {
+      const originalHTML = copyBtn.innerHTML;
+      copyBtn.innerHTML = "✓";
+      copyBtn.style.color = "#28a745";
+      setTimeout(() => {
+        copyBtn.innerHTML = originalHTML;
+        copyBtn.style.color = "";
+      }, 1500);
+    });
+  });
+
   //дата в футере
-  document.getElementById('footerYear').textContent = new Date().getFullYear();
+  document.getElementById("footerYear").textContent = new Date().getFullYear();
 });

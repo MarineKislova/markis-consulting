@@ -3,6 +3,8 @@
 .price-outsourcing {
   &__container {
     @include mh.adaptiv-value("padding", 20, 10, 0);
+    padding-left: 5px !important;
+    padding-right: 5px !important;
   }
 
   &__title {
@@ -26,19 +28,23 @@
 
   &__cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 16px;
     @include mh.adaptiv-value("padding-top", 20, 10, 0);
+
+    @media (max-width: 390px) {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
   }
 
   &__card {
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--accentColor);
+    // border: 1px solid var(--accentColor);
     box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
     background-color: #f8f2eb;
     background-color: var(--accentColorSecond);
-    padding: 16px;
+    padding: 12px;
     border-radius: 16px;
     gap: 16px;
   }

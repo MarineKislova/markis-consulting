@@ -54,6 +54,11 @@
   }
 
   &__remark {
+    span {
+      color: var(--button);
+      font-weight: 600;
+      font-size: 24px;
+    }
   }
 }
 .h2 {

@@ -35,7 +35,8 @@
 @use "blocks/_tovhero.scss";
 @use "blocks/_tovintro.scss";
 @use "blocks/_tovforwho.scss";
-
+@use "blocks/_tovsuprovid.scss";
+@use "blocks/_tovcost.scss";
 @use "blocks/_tovcall.scss";
 
 // части
@@ -112,7 +113,7 @@ html {
   right: 30px;
   width: 50px;
   height: 50px;
-  background-color: rgba(186, 90, 90, 0.8); // Твій акцентний синій
+  background-color: rgba(186, 90, 90, 0.8);
   color: #fff;
   border: none;
   border-radius: 50%;
@@ -147,6 +148,130 @@ html {
   }
 }
 
+@keyframes callPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 7px rgba(40, 167, 69, 0);
+  }
+}
+
+
+
+
+.call-widget {
+  position: fixed;
+  bottom: 100px;
+  right: 30px; /* Можете поставить left: 24px, если справа уже есть scroll-top */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1000;
+  font-family: sans-serif;
+
+  @media (max-width: 768px) {
+    bottom: 72px;
+    right: 20px;
+    gap: 8px;
+  }
+}
+
+.call-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(2, 165, 41, 0.8);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+  cursor: pointer;
+
+
+  @media (min-width: 769px) {
+    animation: callPulse 3500ms ease-in-out infinite;
+  }
+
+  @media (max-width: 768px) {
+    width: 40px;
+    height: 40px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
+.call-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+/* Всплывающее окно с номером (скрыто по умолчанию) */
+.call-popup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  color: #222222;
+  padding: 10px;
+  border-radius: 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(15px);
+  transition: all 0.25s ease;
+}
+
+.call-widget.is-open .call-popup {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.phone-number {
+  color: #222222;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.phone-number:hover {
+  color: #28a745;
+}
+
+.copy-btn {
+  background: #f1f3f5;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #555;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.copy-btn:hover {
+  background: #e2e6ea;
+  color: #000;
+}
 .form-group {
   position: relative;
 
