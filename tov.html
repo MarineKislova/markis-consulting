@@ -8,22 +8,22 @@
   <link rel="icon" type="image/png" href="img/Logo_Favicon-removebg-preview.png">
 
   <!-- icons -->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261202171321">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261208172454">
 
   <!-- fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261202171321"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261208172454"
     rel="stylesheet"
   />
 
   <!-- скрипты  -->
-   <script src="https://www.google.com/recaptcha/api.js?_v=20261202171321" async defer></script>
+   <script src="https://www.google.com/recaptcha/api.js?_v=20261208172454" async defer></script>
 
   <!-- style -->
-  <link rel="stylesheet" href="css/style.min.css?_v=20261202171321" />
+  <link rel="stylesheet" href="css/style.min.css?_v=20261208172454" />
   <title>Маркіс Консалтинг | Юридичні особи | Супровід</title>
 </head>
 
@@ -68,8 +68,8 @@
           <!-- Выпадающее меню (изначально скрыто через hidden) -->
           <div class="header__submenu" id="products-submenu" hidden>
             <ul class="header__submenu-links">
-              <li class="header__submenu-link"><a href="#">One</a></li>
-              <li class="header__submenu-link"><a href="#">Two</a></li>
+              <li class="header__submenu-link"><a href="../consultation.html">Консультація бухгалтера</a></li>
+              <li class="header__submenu-link"><a href="../salary.html">Заробітна плата та кадровий облік</a></li>
               <li class="header__submenu-link"><a href="#">Three</a></li>
               <li class="header__submenu-link"><a href="#">Four</a></li>
               <li class="header__submenu-link"><a href="#">Five</a></li>
@@ -116,8 +116,8 @@
             <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Послуги</button>
 
             <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
-              <li class="mobile-menu__submenu-link"><a href="#">One</a></li>
-              <li class="mobile-menu__submenu-link"><a href="#">Two</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../consultation.html">Консультація бухгалтера</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../salary.html">Заробітна плата та кадровий облік</a></li>
               <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
               <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
               <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
@@ -184,7 +184,7 @@
                   <div class="tovforwho__card-tax">ЄДИНИЙ ПОДАТОК</div>
                   <div class="tovforwho__card-name">ТОВ на єдиному податку</div>
                   <div class="tovforwho__card-price">від 3830 грн / місць</div>
-                  <div class="tovforwho__card-remark">Первинка · Зарплата · Річна звітність</div>
+                  <div class="tovforwho__card-remark">Первинка · Податковий облік · Річна звітність</div>
                 </div>
                 <div class="tovforwho__card">
                   <div class="tovforwho__card-tax">ЗАГАЛЬНА СИСТЕМА</div>
@@ -193,61 +193,79 @@
                   <div class="tovforwho__card-remark">Податок на прибуток · Витрати · Фінзвітність</div>
                 </div>
               </div>
-              <div class="tovforwho__remark">ПДВ — окремий податок, і його може сплачувати компанія на будь-якій системі. Якщо ви платник ПДВ, додаємо податкові накладні й декларацію з ПДВ до супроводу. Вартість залежить від кількості операцій і працівників, називаємо її після знайомства.</div>
+              <div class="tovforwho__remark">
+                <span>*</span> ПДВ — окремий податок, і його може сплачувати компанія на будь-якій системі. Якщо ви платник ПДВ, додаємо податкові накладні й декларацію з ПДВ до супроводу. Вартість
+                залежить від кількості операцій, називаємо її після знайомства.
+              </div>
             </div>
           </div>
-          <div class="fopsuprovid">
-            <div class="fopsuprovid__container">
-              <div class="fopsuprovid__title h2">Що входить до бухгалтерського супроводу ФОП 1 групи</div>
-              <div class="fopsuprovid__point h3">Ведення обліку доходів</div>
-              <ul class="fopsuprovid__list">
-                <li>Облік готівкових та безготівкових надходжень.</li>
-                <li>Перевірка банківських виписок.</li>
-                <li>Контроль правильності визначення доходу для цілей оподаткування.</li>
-                <li>Помісячне відображення отриманих доходів</li>
-                <li>Перевірка відповідності отриманих доходів вимогам спрощеної системи оподаткування.</li>
+          <div class="tovsuprovid">
+            <div class="tovsuprovid__container">
+              <div class="tovsuprovid__title h2">Що входить до бухгалтерського супроводу ТОВ</div>
+              <div class="tovsuprovid__point h3">Організація бухгалтерського обліку</div>
+              <ul class="tovsuprovid__list">
+                <li>Організація ведення бухгалтерського обліку відповідно до вимог законодавства.</li>
+                <li>Опрацювання первинних документів щодо господарських операцій.</li>
+                <li>Облік доходів, витрат та розрахунків із контрагентами.</li>
+                <li>Облік руху коштів за банківськими рахунками.</li>
+                <li>Облік основних засобів та інших активів підприємства.</li>
+                <li>Контроль правильності оформлення первинних документів.</li>
+                <li>Систематизація та зберігання облікової документації.</li>
               </ul>
-              <div class="fopsuprovid__point h3">Контроль податкових зобов'язань</div>
-              <ul class="fopsuprovid__list">
-                <li>Розрахунок єдиного податку, військового збору та ЄСВ.</li>
-                <li>Контроль строків сплати.</li>
+              <div class="tovsuprovid__point h3">Облік господарських операцій</div>
+              <ul class="tovsuprovid__list">
+                <li>Опрацювання рахунків, актів, накладних та інших первинних документів.</li>
+                <li>Відображення надходження та реалізації товарів, робіт і послуг.</li>
+                <li>Облік розрахунків із покупцями та постачальниками.</li>
+                <li>Контроль взаєморозрахунків із контрагентами.</li>
+                <li>Опрацювання банківських виписок.</li>
+                <li>Контроль повноти документального оформлення господарських операцій.</li>
+              </ul>
+              <div class="tovsuprovid__point h3">Контроль податкових зобов'язань</div>
+              <ul class="tovsuprovid__list">
+                <li>Розрахунок податків відповідно до обраної системи оподаткування.</li>
+                <li>Контроль строків сплати податків та обов'язкових платежів.</li>
                 <li>Перевірка стану розрахунків із бюджетом.</li>
                 <li>Контроль наявності податкової заборгованості та переплат.</li>
+                <li>Контроль дотримання вимог і обмежень обраної системи оподаткування.</li>
               </ul>
-              <div class="fopsuprovid__point h3">Контроль обмежень</div>
-              <ul class="fopsuprovid__list">
-                <li>Контроль річного ліміту доходу.</li>
-                <li>Перевірка відповідності діяльності умовам першої групи.</li>
-                <li>Консультації щодо можливих наслідків порушення умов спрощеної системи.</li>
+              <div class="tovsuprovid__point h3">Податковий облік ПДВ</div>
+              <p>Для підприємств, зареєстрованих платниками ПДВ:</p>
+              <div class="tovsuprovid__btn btn"><a href="valueaddedtax.html">Облік ПДВ</a></div>
+              <div class="tovsuprovid__point h3">Кадровий облік та заробітна плата</div>
+              <p>Для підприємств із найманими працівниками:</p>
+              <ul class="tovsuprovid__list">
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
               </ul>
-              <div class="fopsuprovid__point h3">Податкова звітність</div>
-              <ul class="fopsuprovid__list">
-                <li>Підготовка річної декларації платника єдиного податку.</li>
-                <li>Заповнення необхідних додатків.</li>
-                <li>Подання звітності до податкової служби.</li>
-                <li>Контроль отримання квитанцій про прийняття звітності.</li>
+              <div class="tovsuprovid__point h3">Податкова та фінансова звітність</div>
+              <ul class="tovsuprovid__list">
+                <li>Підготовка та подання декларації платника єдиного податку третьої групи.</li>
+                <li>Підготовка декларації з податку на прибуток для підприємств на загальній системі.</li>
+                <li>Підготовка фінансової звітності.</li>
+                <li>Контроль квитанцій про прийняття звітності.</li>
               </ul>
-              <div class="fopsuprovid__point h3">Консультаційна підтримка</div>
-              <ul class="fopsuprovid__list">
-                <li>Консультації з питань оподаткування та ведення обліку.</li>
-                <li>Роз'яснення щодо дозволених видів діяльності.</li>
-                <li>Допомога у виборі системи оподаткування.</li>
-                <li>Консультації щодо переходу на іншу групу єдиного податку.</li>
+              <div class="tovsuprovid__point h3">Консультаційна підтримка</div>
+              <ul class="tovsuprovid__list">
+                <li>Консультації з питань бухгалтерського обліку та оподаткування.</li>
+                <li>Роз'яснення щодо оформлення господарських операцій.</li>
+                <li>Консультації з питань первинної документації.</li>
+                <li>Рекомендації щодо організації документообігу.</li>
+                <li>Консультації щодо вибору системи оподаткування.</li>
+                <li>Роз'яснення щодо податкових зобов'язань та строків подання звітності.</li>
               </ul>
             </div>
           </div>
-          <div class="fopperehod">
-            <div class="fopperehod__container">
-              <div class="fopperehod__title h2">Коли варто перейти з 1 групи на іншу систему оподаткування</div>
-              <div class="fopperehod__subtitle">Перша група має суттєві обмеження, які можуть стати перешкодою для розвитку бізнесу.</div>
-              <div class="fopperehod__point">Розглянути перехід на іншу групу варто, якщо:</div>
-              <ul class="fopperehod__list">
-                <li>Планується розширення переліку послуг або видів діяльності.</li>
-                <li>З'являється потреба працювати з іншими ФОП або юридичними особами.</li>
-                <li>Планується найм працівників.</li>
-                <li>Дохід наближається до встановленого річного ліміту.</li>
-                <li>Фактична діяльність більше не відповідає умовам першої групи.</li>
-              </ul>
+          <div class="tovcost">
+            <div class="tovcost__container">
+              <div class="tovcost__title h2">Від чого залежить вартість бухгалтерського супроводу</div>
+              <p>Вартість залежить від системи оподаткування, наявності ПДВ, кількості господарських операцій, працівників та додаткових напрямів діяльності.</p>
+              <p>Точний перелік послуг і вартість визначаються після ознайомлення з діяльністю підприємства та обсягом бухгалтерської роботи.</p>
             </div>
           </div>
           <div class="tovcall">
@@ -286,13 +304,13 @@
       <div class="footer__column-text"></div>
     </div>
     <div class="footer__column">
-      <p class="footer__column-title">Послуги</p>
+      <p class="footer__column-title"><a href="../services.html">Послуги</a></p>
     </div>
     <div class="footer__column">
       <p class="footer__column-title">Години роботи</p>
       <p class="footer__column-text">ПН - ПТ | 9.00 - 18.00 | для клієнтів по всій Україні</p>
       <div class="footer__column-social">
-        <p class="footer__column-title">Ми в соціальних мережах</p>
+        <p class="footer__column-title">Соціальні мережи</p>
         <div class="footer__column-socialIcons">
           <a class="footer__column-facebook" href="https://www.facebook.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
             <img src="../icons/facebook.svg" alt="facebook" />
@@ -318,8 +336,11 @@
     </div>
   </div>
   <div class="footer__resume">
-    <p>МАРКІС КОНСАЛТИНГ — бухгалтерський супровід ФОП та ТОВ, ведення бухгалтерського й податкового обліку, розрахунок заробітної плати та кадровий облік.</p>
-    <p>Допомагаємо підприємцям і компаніям впевнено вести бізнес, своєчасно виконувати податкові зобов'язання та підтримувати порядок у фінансах і документах.</p>
+    <p>
+      МАРКІС КОНСАЛТИНГ — бухгалтерський супровід ФОП та ТОВ, ведення бухгалтерського й податкового обліку. Допомагаємо бізнесу впевнено вести бізнес, своєчасно виконувати податкові зобов'язання та
+      підтримувати порядок у фінансах і документах.
+    </p>
+    <p></p>
   </div>
   <div class="footer_copyright">© <span id="footerYear"></span> МАРКІС КОНСАЛТИНГ. Усі права захищені.</div>
 </footer>
@@ -327,9 +348,26 @@
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
   </svg>
-</button>
+</button>, <div class="call-widget" id="callWidget">
+  <!-- Плашка с номером для десктопа -->
+  <div class="call-popup" id="callPopup">
+    <a href="tel:+380991234567" class="phone-number">+38 (068) 522-19-52</a>
+    <button type="button" class="copy-btn" id="copyPhone" title="Скопіювати номер" aria-label="Скопіювати номер">
+      <svg viewBox="0 0 24 24" width="16" height="16">
+        <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Основная кнопка (аналог вашей scroll-top) -->
+  <a href="tel:+380685221952" class="call-btn" id="callBtn" aria-label="Зателефонувати">
+    <svg viewBox="0 0 24 24" width="24" height="24">
+      <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+    </svg>
+  </a>
+</div>
     </div>
 
-    <script src="js/app.min.js?_v=20261202171321"></script>
+    <script src="js/app.min.js?_v=20261208172454"></script>
   </body>
 </html>

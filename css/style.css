@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 * {
   padding: 0px;
   margin: 0px;
@@ -92,7 +94,7 @@ h6 {
   --textColorPrime: #4e4639;
   --textColorPrime: #1c1c16;
   --button: #ba5a5a;
-  --accentColor: #c5a05a;
+  --accentColor: #895a05;
   --accentColorSecond: rgba(255, 215, 196, 0.5);
 }
 
@@ -567,6 +569,7 @@ h6 {
   padding: 16px;
   text-align: center;
   font-weight: 600;
+  line-height: 1.3;
 }
 
 .footer__resume {
@@ -580,7 +583,8 @@ h6 {
   margin: 0 auto;
   font-size: 18px;
   padding: 16px;
-  text-align: center;
+  text-align: justify;
+  text-indent: 5%;
   font-weight: 600;
   line-height: 1.5;
   max-width: 1200px;
@@ -700,6 +704,10 @@ h6 {
   width: 200px;
 }
 
+.fa-brands {
+  font-size: 36px;
+}
+
 .fa-whatsapp:hover {
   -webkit-transform: scale(1.5);
       -ms-transform: scale(1.5);
@@ -712,7 +720,7 @@ h6 {
           transform: scale(1.5);
 }
 
-.no-webp .hero {
+.no-webp .hero{
   background: url(../../img/hero.png) center center/cover no-repeat; }
 
 .hero {
@@ -1194,6 +1202,8 @@ h6 {
 
 .price-outsourcing__container {
   padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  padding-left: 5px !important;
+  padding-right: 5px !important;
 }
 
 .price-outsourcing__subtitle {
@@ -1218,7 +1228,7 @@ h6 {
 .price-outsourcing__cards {
   display: -ms-grid;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 16px;
   padding-top: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
 }
@@ -1231,12 +1241,11 @@ h6 {
   -webkit-box-direction: normal;
       -ms-flex-direction: column;
           flex-direction: column;
-  border: 1px solid var(--accentColor);
   -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
           box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
   background-color: #f8f2eb;
   background-color: var(--accentColorSecond);
-  padding: 16px;
+  padding: 12px;
   border-radius: 16px;
   gap: 16px;
 }
@@ -1354,7 +1363,7 @@ h6 {
   padding: 20px 10px;
 }
 
-.no-webp .howProvided-outsourcing__container {
+.no-webp .howProvided-outsourcing__container{
   background: url(../../img/howProvided.png) right center/auto 90% no-repeat; }
 
 .howProvided-outsourcing__content {
@@ -1436,7 +1445,7 @@ h6 {
      object-fit: contain;
 }
 
-.no-webp .contact-outsourcing__container {
+.no-webp .contact-outsourcing__container{
   background: url(../../img/contact-removebg-preview.png) left no-repeat; }
 
 .contact-outsourcing__subtitle {
@@ -1573,6 +1582,10 @@ h6 {
   line-height: 1.3;
   font-weight: 600;
   color: var(--accentColor);
+}
+
+.fa-brands {
+  font-size: 36px;
 }
 
 .accordion-faq__container {
@@ -2054,7 +2067,7 @@ h6 {
   border-radius: 50%;
 }
 
-.no-webp .fophero {
+.no-webp .fophero{
   background: url(../../img/hero.png) center center/cover no-repeat; }
 
 .fophero {
@@ -2114,6 +2127,10 @@ h6 {
   line-height: 1.5;
 }
 
+.fopforwho__subtitle {
+  text-align: justify;
+}
+
 .fopforwho__list {
   line-height: 1.5;
 }
@@ -2134,7 +2151,7 @@ h6 {
   background-color: var(--button);
 }
 
-.no-webp .fopsuprovid__container {
+.no-webp .fopsuprovid__container{
   background: url(../../img/forWho-outsourcing-removebg-preview.png) right no-repeat; }
 
 .fopsuprovid__container {
@@ -2202,7 +2219,7 @@ h6 {
   margin-bottom: 20px;
 }
 
-.no-webp .fopcall__container {
+.no-webp .fopcall__container{
   background: url(../../img/contact-removebg-preview.png) right bottom/auto 70% no-repeat; }
 
 .fopcall__container {
@@ -2237,7 +2254,7 @@ h6 {
   font-size: 36px;
 }
 
-.no-webp .tovhero {
+.no-webp .tovhero{
   background: url(../../img/hero.png) center center/cover no-repeat; }
 
 .tovhero {
@@ -2343,11 +2360,71 @@ h6 {
   font-size: 16px;
 }
 
+.tovforwho__remark span {
+  color: var(--button);
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.no-webp .tovsuprovid__container{
+  background: url(../../img/forWho-outsourcing-removebg-preview.png) right no-repeat; }
+
+.tovsuprovid__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.tovsuprovid__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.tovsuprovid__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.tovsuprovid__btn {
+  margin-left: 10%;
+}
+
+.tovcost__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+}
+
+.tovcost__container p {
+  line-height: 1.5;
+  font-weight: 500;
+  text-align: justify;
+}
+
 .tovcall {
   margin-bottom: 20px;
 }
 
-.no-webp .tovcall__container {
+.no-webp .tovcall__container{
   background: url(../../img/contact-removebg-preview.png) right bottom/auto 70% no-repeat; }
 
 .tovcall__container {
@@ -2380,6 +2457,263 @@ h6 {
 
 .tovcall__message {
   font-size: 36px;
+}
+
+.no-webp .vathero{
+  background: url(../../img/hero.png) center center/cover no-repeat; }
+
+.vathero {
+  width: 100%;
+  -webkit-box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+          box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+  padding-top: 50px;
+}
+
+.vathero__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: calc(50px + 50 * (100vw - 320px) / (1920 - 320));
+  gap: calc(30px + 20 * (100vw - 320px) / (1920 - 320));
+}
+
+.vathero__container h1 {
+  padding-left: 5%;
+  font-size: 36px;
+  font-family: "Playfair Display";
+  color: #845003;
+  font-weight: 500;
+  text-align: center;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.vatintro__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.no-webp .vatsuprovid__container{
+  background: url(../../img/forWho-outsourcing-removebg-preview.png) right no-repeat; }
+
+.vatsuprovid__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.vatsuprovid__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.vatsuprovid__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.no-webp .serviceshero{
+  background: url(../../img/hero.png) center center/cover no-repeat; }
+
+.serviceshero {
+  width: 100%;
+  -webkit-box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+          box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.6);
+  padding-top: 50px;
+}
+
+.serviceshero__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: calc(30px + 20 * (100vw - 320px) / (1920 - 320));
+  gap: calc(30px + 20 * (100vw - 320px) / (1920 - 320));
+}
+
+.serviceshero__container h1 {
+  padding-left: 5%;
+  font-size: 36px;
+  font-family: "Playfair Display";
+  color: #845003;
+  font-weight: 500;
+  text-align: center;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.no-webp .servicescards{
+  background: url(../../img/services.png) center no-repeat; }
+
+.servicescards {
+  border-radius: 16px;
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+          box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+}
+
+.servicescards__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  padding-left: 5px !important;
+  padding-right: 5px !important;
+}
+
+.servicescards__cards {
+  display: -ms-grid;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+  gap: 16px;
+  padding-top: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  padding: 16px;
+}
+
+.servicescard {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.31);
+          box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.31);
+  background-color: rgba(220, 220, 220, 0.8);
+  backdrop-filter: blur(4px) saturate(280%);
+  padding: 16px 34px;
+  border-radius: 16px;
+  gap: 16px;
+}
+
+.servicescard p {
+  line-height: 1.5;
+}
+
+.servicescard__title {
+  color: rgb(46, 28, 20);
+  font-weight: 700 !important;
+}
+
+.servicescard__price {
+  font-weight: 700;
+  color: var(--button);
+}
+
+.servicescard__list {
+  line-height: 1.5;
+}
+
+.servicescard__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.servicescard__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
+.servicescard li:hover a {
+  -webkit-transform: scale(1.055);
+      -ms-transform: scale(1.055);
+          transform: scale(1.055);
+  font-weight: 500;
+  color: var(--button);
+}
+
+.servicescard__btn {
+  -ms-flex-item-align: end;
+      align-self: flex-end;
+}
+
+.no-webp .consultation{
+  background: url(../../img/services.png) center no-repeat; }
+
+.consultation {
+  border-radius: 16px;
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+          box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+}
+
+.consultation__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 24px;
+  line-height: 1.5;
+  border-radius: 16px;
+  background-color: rgba(231, 231, 231, 0.8);
+  backdrop-filter: blur(6px) saturate(280%);
+}
+
+.consultation__section {
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.consultation__section p {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  text-align: justify;
+}
+
+.consultation__when {
+  font-weight: 600;
+}
+
+.consultation__list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.consultation__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
 }
 
 html,
@@ -2427,6 +2761,9 @@ html {
   -webkit-box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
           box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
   text-align: center;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
 }
 
 .btn:hover {
@@ -2499,6 +2836,159 @@ html {
   background-color: rgba(255, 0, 0, 0.8);
   -webkit-box-shadow: 0 5px 15px rgba(195, 17, 12, 0.3);
           box-shadow: 0 5px 15px rgba(195, 17, 12, 0.3);
+}
+
+@-webkit-keyframes callPulse {
+  0% {
+    -webkit-box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.55);
+            box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.55);
+  }
+
+  70% {
+    -webkit-box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+            box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+  }
+
+  100% {
+    -webkit-box-shadow: 0 0 0 7px rgba(40, 167, 69, 0);
+            box-shadow: 0 0 0 7px rgba(40, 167, 69, 0);
+  }
+}
+
+@keyframes callPulse {
+  0% {
+    -webkit-box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.55);
+            box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.55);
+  }
+
+  70% {
+    -webkit-box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+            box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+  }
+
+  100% {
+    -webkit-box-shadow: 0 0 0 7px rgba(40, 167, 69, 0);
+            box-shadow: 0 0 0 7px rgba(40, 167, 69, 0);
+  }
+}
+
+.call-widget {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  /* Можете поставить left: 24px, если справа уже есть scroll-top */
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 12px;
+  z-index: 1000;
+  font-family: sans-serif;
+}
+
+.call-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(2, 165, 41, 0.8);
+  color: #ffffff;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-decoration: none;
+  -webkit-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  -webkit-transition: background-color 0.2s ease, -webkit-transform 0.2s ease;
+  transition: background-color 0.2s ease, -webkit-transform 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, -webkit-transform 0.2s ease;
+  cursor: pointer;
+}
+
+.call-btn:hover {
+  background-color: #218838;
+  -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+          transform: scale(1.05);
+}
+
+/* Всплывающее окно с номером (скрыто по умолчанию) */
+
+.call-popup {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  color: #222222;
+  padding: 10px;
+  border-radius: 30px;
+  -webkit-box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transform: translateX(15px);
+      -ms-transform: translateX(15px);
+          transform: translateX(15px);
+  -webkit-transition: all 0.25s ease;
+  transition: all 0.25s ease;
+}
+
+.call-widget.is-open .call-popup {
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: translateX(0);
+      -ms-transform: translateX(0);
+          transform: translateX(0);
+}
+
+.phone-number {
+  color: #222222;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.phone-number:hover {
+  color: #28a745;
+}
+
+.copy-btn {
+  background: #f1f3f5;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  cursor: pointer;
+  color: #555;
+  -webkit-transition: background 0.2s, color 0.2s;
+  transition: background 0.2s, color 0.2s;
+}
+
+.copy-btn:hover {
+  background: #e2e6ea;
+  color: #000;
 }
 
 .form-group {
@@ -2579,6 +3069,13 @@ html {
       align-self: center;
 }
 
+@media (min-width: 769px) {
+  .call-btn {
+    -webkit-animation: callPulse 3500ms ease-in-out infinite;
+            animation: callPulse 3500ms ease-in-out infinite;
+  }
+}
+
 @media (min-width: 990px) {
   .hero__lead {
     display: none;
@@ -2586,14 +3083,26 @@ html {
 }
 
 @media (max-width: 1200px) {
-  .no-webp .fopsuprovid__container {
+  .no-webp .fopsuprovid__container{
     background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
 
-  .no-webp .fopcall__container {
+  .no-webp .fopcall__container{
     background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
 
-  .no-webp .tovcall__container {
+  .no-webp .tovsuprovid__container{
     background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
+
+  .no-webp .tovcall__container{
+    background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
+
+  .no-webp .vatsuprovid__container{
+    background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom/auto 30% no-repeat; }
+
+  .no-webp .servicescards{
+    background: url(../../img/fservices.png) right bottom/auto 30% no-repeat; }
+
+  .no-webp .consultation{
+    background: url(../../img/fservices.png) right bottom/auto 30% no-repeat; }
 }
 
 @media (max-width: 1150px) {
@@ -2605,6 +3114,20 @@ html {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
+  }
+}
+
+@media (max-width: 999px) {
+  .footer__column {
+    text-align: center;
+  }
+
+  .footer__column-socialIcons {
+    margin: 0px auto;
+  }
+
+  .footer__column-message {
+    margin: 0px auto;
   }
 }
 
@@ -2632,7 +3155,7 @@ html {
     width: 100%;
   }
 
-  .no-webp .contact-outsourcing__container {
+  .no-webp .contact-outsourcing__container{
     background: url(../../img/contact-removebg-preview.png) left bottom/auto 70% no-repeat; }
 
   .contact-outsourcing__right {
@@ -2647,15 +3170,27 @@ html {
   }
 
   .fopsuprovid__container {
-    background: none;
+    background: none !important;
   }
 
   .fopcall__container {
-    background: none;
+    background: none !important;
+  }
+
+  .tovsuprovid__container {
+    background: none !important;
   }
 
   .tovcall__container {
-    background: none;
+    background: none !important;
+  }
+
+  .vatsuprovid__container {
+    background: none !important;
+  }
+
+  .servicescards {
+    background: none !important;
   }
 }
 
@@ -2733,11 +3268,37 @@ html {
     width: 40px;
     height: 40px;
   }
+
+  .call-widget {
+    bottom: 72px;
+    right: 20px;
+    gap: 8px;
+  }
+
+  .call-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .call-btn svg {
+    width: 20px;
+    height: 20px;
+  }
 }
 
 @media (max-width: 425px) {
   .forWho-outsourcing__card {
     width: 390px;
+  }
+}
+
+@media (max-width: 390px) {
+  .price-outsourcing__cards {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  .servicescards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }
 }
 
@@ -2747,38 +3308,70 @@ html {
   }
 }
 
-.webp .hero { background: url(../../img/hero.webp) center center/cover no-repeat; }
+.webp .hero{ background: url(../../img/hero.webp) center center/cover no-repeat; }
 
-.webp .howProvided-outsourcing__container { background: url(../../img/howProvided.webp) right center/auto 90% no-repeat; }
+.webp .howProvided-outsourcing__container{ background: url(../../img/howProvided.webp) right center/auto 90% no-repeat; }
 
-.webp .contact-outsourcing__container { background: url(../../img/contact-removebg-preview.webp) left no-repeat; }
+.webp .contact-outsourcing__container{ background: url(../../img/contact-removebg-preview.webp) left no-repeat; }
 
-.webp .fophero { background: url(../../img/hero.webp) center center/cover no-repeat; }
+.webp .fophero{ background: url(../../img/hero.webp) center center/cover no-repeat; }
 
-.webp .fopsuprovid__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right no-repeat; }
+.webp .fopsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right no-repeat; }
 
-.webp .fopcall__container { background: url(../../img/contact-removebg-preview.webp) right bottom/auto 70% no-repeat; }
+.webp .fopcall__container{ background: url(../../img/contact-removebg-preview.webp) right bottom/auto 70% no-repeat; }
 
-.webp .tovhero { background: url(../../img/hero.webp) center center/cover no-repeat; }
+.webp .tovhero{ background: url(../../img/hero.webp) center center/cover no-repeat; }
 
-.webp .tovcall__container { background: url(../../img/contact-removebg-preview.webp) right bottom/auto 70% no-repeat; }
+.webp .tovsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right no-repeat; }
 
-@media (max-width: 1200px) {
+.webp .tovcall__container{ background: url(../../img/contact-removebg-preview.webp) right bottom/auto 70% no-repeat; }
 
-  .webp .fopsuprovid__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+.webp .vathero{ background: url(../../img/hero.webp) center center/cover no-repeat; }
+
+.webp .vatsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right no-repeat; }
+
+.webp .serviceshero{ background: url(../../img/hero.webp) center center/cover no-repeat; }
+
+.webp .servicescards{ background: url(../../img/services.webp) center no-repeat; }
+
+.webp .consultation{ background: url(../../img/services.webp) center no-repeat; }
+
+@media (max-width: 1200px){
+
+  .webp .fopsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1200px){
 
-  .webp .fopcall__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+  .webp .fopcall__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1200px){
 
-  .webp .tovcall__container { background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+  .webp .tovsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
 }
 
-@media (max-width: 990px) {
+@media (max-width: 1200px){
 
-  .webp .contact-outsourcing__container { background: url(../../img/contact-removebg-preview.webp) left bottom/auto 70% no-repeat; }
+  .webp .tovcall__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+}
+
+@media (max-width: 1200px){
+
+  .webp .vatsuprovid__container{ background: url(../../img/forWho-outsourcing-removebg-preview.webp) right bottom/auto 30% no-repeat; }
+}
+
+@media (max-width: 1200px){
+
+  .webp .servicescards{ background: url(../../img/fservices.webp) right bottom/auto 30% no-repeat; }
+}
+
+@media (max-width: 1200px){
+
+  .webp .consultation{ background: url(../../img/fservices.webp) right bottom/auto 30% no-repeat; }
+}
+
+@media (max-width: 990px){
+
+  .webp .contact-outsourcing__container{ background: url(../../img/contact-removebg-preview.webp) left bottom/auto 70% no-repeat; }
 }

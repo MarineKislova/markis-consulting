@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" type="image/png" href="img/Logo_Favicon-removebg-preview.png">
+
+  <!-- icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261208172454">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261208172454"
+    rel="stylesheet"
+  />
+
+  <!-- скрипты  -->
+   <script src="https://www.google.com/recaptcha/api.js?_v=20261208172454" async defer></script>
+
+  <!-- style -->
+  <link rel="stylesheet" href="css/style.min.css?_v=20261208172454" />
+  <title>Маркіс Консалтинг | Про нас</title>
+</head>
+
+  <body>
+    <div class="wrapper">
+      <main class="content">
+        <header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo" /></picture></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/">Головна</a></li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Супровід</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="tov.html">Cупровід ТОВ</a></li>
+              <li class="header__submenu-link"><a href="fopfirst.html">ФОП 1 група</a></li>
+              <li class="header__submenu-link"><a href="fopsecond.html">ФОП 2 група</a></li>
+              <li class="header__submenu-link"><a href="fopthird.html">ФОП 3 група без ПДВ</a></li>
+              <li class="header__submenu-link"><a href="fopthirdpdv.html">ФОП 3 група з ПДВ</a></li>
+              <li class="header__submenu-link"><a href="fopcommon.html">ФОП на загальній системі</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадаюющим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Послуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="../consultation.html">Консультація бухгалтера</a></li>
+              <li class="header__submenu-link"><a href="../salary.html">Заробітна плата та кадровий облік</a></li>
+              <li class="header__submenu-link"><a href="#">Three</a></li>
+              <li class="header__submenu-link"><a href="#">Four</a></li>
+              <li class="header__submenu-link"><a href="#">Five</a></li>
+              <li class="header__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link"><a href="about.html">Про нас</a></li>
+        <li class="header__menu-link"><a href="/#contact">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="/">Головна</a></li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Супровід</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="tov.html">Cупровід ТОВ</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopfirst.html">ФОП 1 група</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopsecond.html">ФОП 2 група</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthird.html">ФОП 3 група без ПДВ</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthirdpdv.html">ФОП 3 група з ПДВ</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopcommon.html">ФОП на загальній системі</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадаюющим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Послуги</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="../consultation.html">Консультація бухгалтера</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../salary.html">Заробітна плата та кадровий облік</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Three</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Four</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Five</a></li>
+              <li class="mobile-menu__submenu-link"><a href="#">Six</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link"><a href="about.html">Про нас</a></li>
+          <li class="mobile-menu__nav-link"><a href="/#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <!-- Сделали кнопкой, добавили aria-атрибуты -->
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">UA</button>
+
+        <!-- Добавили hidden по умолчанию -->
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </li>
+          <li class="header__lang-item">
+            <a href="/ru/" hreflang="ru" lang="ru">RU</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="#contact">Консультація</a></button>
+    </div>
+  </div>
+  <!-- end header -->
+</header>
+
+        <!--  -->
+        <div class="tovhero">
+          <div class="tovhero__container">
+            <h1>Консультація бухгалтера для ФОП і ТОВ</h1>
+            <a class="hero__lead" href="#contact">Отримати консультацію</a>
+          </div>
+        </div>
+        <div class="main__container">
+          <div class="tovintro">
+            <div class="tovintro__container">
+              <p>
+                Не знаєте, як правильно оформити господарську операцію, яку систему оподаткування обрати або як діяти в певній податковій ситуації? Допоможемо розібратися з питанням, оцінити можливі
+                наслідки та визначити правильний порядок дій відповідно до чинного законодавства.
+              </p>
+              <p>Консультація доступна як окрема послуга, без укладання договору на постійне бухгалтерське обслуговування.</p>
+            </div>
+          </div>
+          <section class="consultation">
+            <div class="consultation__container">
+              <div class="consultation__section">
+                <h2 class="consultation__title h2">Коли потрібна разова консультація</h2>
+
+                <p>
+                  Консультація стане у пригоді, якщо потрібно отримати професійну думку з конкретного питання, перевірити правильність прийнятого рішення або розібратися в ситуації, яка потребує
+                  бухгалтерських чи податкових знань.
+                </p>
+
+                <p class="consultation__when">Найчастіше звертаються з питань:</p>
+
+                <ul class="consultation__list">
+                  <li>вибору системи оподаткування та умов ведення діяльності ФОП або ТОВ;</li>
+                  <li>відкриття бізнесу та організації бухгалтерського обліку;</li>
+                  <li>оподаткування окремих господарських операцій;</li>
+                  <li>реєстрації платником ПДВ та обліку податкових накладних;</li>
+                  <li>застосування РРО та ПРРО;</li>
+                  <li>оформлення працівників і нарахування заробітної плати;</li>
+                  <li>підготовки та подання податкової звітності;</li>
+                  <li>виправлення помилок в обліку та звітності;</li>
+                  <li>отримання запитів і повідомлень від податкової.</li>
+                </ul>
+              </div>
+
+              <div class="consultation__section">
+                <h2 class="consultation__title h2">Що ви отримуєте</h2>
+
+                <ul class="consultation__list">
+                  <li>
+                    <strong>Розбір конкретної ситуації.</strong>
+                    Аналіз обставин та інформації, що стосується вашого питання.
+                  </li>
+                  <li>
+                    <strong>Професійне роз'яснення.</strong>
+                    Пояснення вимог законодавства та особливостей їх застосування.
+                  </li>
+                  <li>
+                    <strong>Оцінку можливих наслідків.</strong>
+                    На що варто звернути увагу та які ризики врахувати.
+                  </li>
+                  <li>
+                    <strong>Рекомендації.</strong>
+                    Практичні варіанти вирішення питання та подальші дії.
+                  </li>
+                </ul>
+
+                <p>Консультація не передбачає автоматичного виконання облікових робіт, підготовки документів або подання звітності. Такі завдання узгоджуються окремо.</p>
+              </div>
+
+              <div class="consultation__section">
+                <h2 class="consultation__title h2">Як проходить консультація</h2>
+
+                <ul class="consultation__list">
+                  <li>
+                    <strong>Звернення.</strong>
+                    Ви коротко описуєте питання, яке потребує розгляду.
+                  </li>
+                  <li>
+                    <strong>Уточнення.</strong>
+                    За необхідності запитую додаткову інформацію та документи.
+                  </li>
+                  <li>
+                    <strong>Аналіз.</strong>
+                    Розглядаю ситуацію з урахуванням вимог законодавства.
+                  </li>
+                  <li>
+                    <strong>Консультація.</strong>
+                    Обговорюємо питання, можливі рішення та подальші дії.
+                  </li>
+                </ul>
+
+                <p>Консультації проводяться дистанційно.</p>
+              </div>
+
+              <div class="consultation__section">
+                <h2 class="consultation__title h2">Що підготувати до консультації</h2>
+
+                <p>Щоб предметно розглянути питання, бажано заздалегідь підготувати:</p>
+
+                <ul class="consultation__list">
+                  <li>короткий опис ситуації та конкретні питання;</li>
+                  <li>інформацію про форму діяльності — ФОП або ТОВ;</li>
+                  <li>систему оподаткування та статус платника ПДВ;</li>
+                  <li>документи, які стосуються питання;</li>
+                  <li>листи, запити або повідомлення податкової, якщо консультація стосується їх.</li>
+                </ul>
+
+                <p>Чим повнішою буде вихідна інформація, тим предметнішою буде консультація.</p>
+              </div>
+            </div>
+          </section>
+          <div class="tovcall">
+            <div class="tovcall__container">
+              <div class="tovcall__title h2">Маєте запитання щодо бухгалтерського супроводу або хочете розрахувати вартість послуг?</div>
+              <div class="tovcall__subtitle">
+                Перший дзвінок — без зобов’язань. <br />
+                Розкажіть про свій бізнес — визначимо, як можемо вам допомогти.
+              </div>
+              <p>Зателефонуйте або напишіть</p>
+
+              <div class="tovcall__phone">
+                <a href="tel:+380685221952">+38 068 522 19 52</a>
+                <a href="tel:+380955221952">+38 095 522 19 52</a>
+              </div>
+              <div class="tovcall__message">
+                <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(34, 193, 145)"></i></a>
+                <a href="viber://chat?number=%2B380685221952">
+                  <i class="fa-brands fa-viber" style="color: rgb(122, 100, 188)"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!--  -->
+      <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__column">
+      <div class="footer__logo">
+        <a href="/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo" /></picture></a>
+      </div>
+
+      <div class="footer__column-programs">MEDOC · BAS · VCHASNO · PAPERLESS · CHECKBOX · ДІЯ</div>
+
+      <div class="footer__column-text"></div>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title"><a href="../services.html">Послуги</a></p>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Години роботи</p>
+      <p class="footer__column-text">ПН - ПТ | 9.00 - 18.00 | для клієнтів по всій Україні</p>
+      <div class="footer__column-social">
+        <p class="footer__column-title">Соціальні мережи</p>
+        <div class="footer__column-socialIcons">
+          <a class="footer__column-facebook" href="https://www.facebook.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/facebook.svg" alt="facebook" />
+          </a>
+          <a class="footer__column-instagram" href="https://www.instagram.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/instagram.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Зв'яжіться з нами</p>
+      <p class="footer__column-text">м. Харків</p>
+      <p class="footer__column-text"><a href="tel:+380685221952">+38 068 522 19 52</a></p>
+      <p class="footer__column-text"><a href="tel:+380955221952">+38 095 522 19 52</a></p>
+      <p class="footer__column-text"><a href="mailto:">markis.consulting@gmail.com</a></p>
+      <div class="footer__column-message">
+        <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(99, 230, 190)"></i></a>
+        <a href="viber://chat?number=%2B380685221952">
+          <i class="fa-brands fa-viber" style="color: rgb(177, 151, 252)"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__resume">
+    <p>
+      МАРКІС КОНСАЛТИНГ — бухгалтерський супровід ФОП та ТОВ, ведення бухгалтерського й податкового обліку. Допомагаємо бізнесу впевнено вести бізнес, своєчасно виконувати податкові зобов'язання та
+      підтримувати порядок у фінансах і документах.
+    </p>
+    <p></p>
+  </div>
+  <div class="footer_copyright">© <span id="footerYear"></span> МАРКІС КОНСАЛТИНГ. Усі права захищені.</div>
+</footer>
+ <button class="scroll-top" id="scrollTop" aria-label="Вгору">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+  </svg>
+</button>, <div class="call-widget" id="callWidget">
+  <!-- Плашка с номером для десктопа -->
+  <div class="call-popup" id="callPopup">
+    <a href="tel:+380991234567" class="phone-number">+38 (068) 522-19-52</a>
+    <button type="button" class="copy-btn" id="copyPhone" title="Скопіювати номер" aria-label="Скопіювати номер">
+      <svg viewBox="0 0 24 24" width="16" height="16">
+        <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Основная кнопка (аналог вашей scroll-top) -->
+  <a href="tel:+380685221952" class="call-btn" id="callBtn" aria-label="Зателефонувати">
+    <svg viewBox="0 0 24 24" width="24" height="24">
+      <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+    </svg>
+  </a>
+</div>
+    </div>
+
+    <script src="js/app.min.js?_v=20261208172454"></script>
+  </body>
+</html>
