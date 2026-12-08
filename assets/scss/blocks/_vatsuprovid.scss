@@ -1,0 +1,49 @@
+@use "../utils/_mixins" as mh;
+
+.vatsuprovid {
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    line-height: 1.5;
+
+    background: url(../../img/forWho-outsourcing-removebg-preview.png) right no-repeat;
+
+    @media (max-width: 1200px) {
+      background: url(../../img/forWho-outsourcing-removebg-preview.png) right bottom / auto 30% no-repeat;
+    }
+
+    @media (max-width: 990px) {
+      background: none !important;
+    }
+  }
+
+  &__title {
+  }
+
+  &__point {
+  }
+
+  &__list {
+    li {
+      position: relative;
+      padding-left: 18px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.5em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--button);
+      }
+    }
+  }
+}
+.h2 {
+}
+.h3 {
+}

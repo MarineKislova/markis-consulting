@@ -38,6 +38,12 @@
 @use "blocks/_tovsuprovid.scss";
 @use "blocks/_tovcost.scss";
 @use "blocks/_tovcall.scss";
+@use "blocks/_vathero.scss";
+@use "blocks/_vatintro.scss";
+@use "blocks/_vatsuprovid.scss";
+@use "blocks/_serviceshero.scss";
+@use "blocks/_servicescards.scss";
+@use "blocks/_consultation.scss";
 
 // части
 
@@ -79,6 +85,7 @@ html {
   font-family: "Inter";
   box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.6);
   text-align: center;
+  width: max-content;
 
   &:hover {
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.8);
@@ -160,9 +167,6 @@ html {
   }
 }
 
-
-
-
 .call-widget {
   position: fixed;
   bottom: 100px;
@@ -195,7 +199,6 @@ html {
     transform 0.2s ease,
     background-color 0.2s ease;
   cursor: pointer;
-
 
   @media (min-width: 769px) {
     animation: callPulse 3500ms ease-in-out infinite;

@@ -1,0 +1,94 @@
+@use "../utils/_mixins" as mh;
+
+.servicescards {
+  border-radius: 16px;
+  @include mh.adaptiv-value("padding", 20, 10, 0);
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
+
+  background: url(../../img/services.png) center no-repeat;
+
+  @media (max-width: 1200px) {
+    background: url(../../img/fservices.png) right bottom / auto 30% no-repeat;
+  }
+
+  @media (max-width: 990px) {
+    background: none !important;
+  }
+  &__container {
+    @include mh.adaptiv-value("padding", 20, 10, 0);
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+    gap: 16px;
+    @include mh.adaptiv-value("padding-top", 20, 10, 0);
+    padding: 16px;
+    @media (max-width: 390px) {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+  }
+}
+.servicescard {
+  display: flex;
+  flex-direction: column;
+  // border: 1px solid var(--accentColor);
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.31);
+  background-color: rgba(220, 220, 220, 0.8);
+  backdrop-filter: blur(4px) saturate(280%);
+  padding: 16px 34px;
+  border-radius: 16px;
+  gap: 16px;
+
+  p {
+    line-height: 1.5;
+  }
+
+  &__title {
+    color: rgb(46, 28, 20);
+    font-weight: 700 !important;
+  }
+
+  &__price {
+    font-weight: 700;
+    color: var(--button);
+  }
+
+  &__list {
+    line-height: 1.5;
+
+    li {
+      position: relative;
+      padding-left: 18px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.6em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--button);
+      }
+    }
+  }
+
+  li {
+    &:hover {
+      a {
+        transform: scale(1.055);
+        font-weight: 500;
+        color: var(--button);
+      }
+    }
+  }
+
+  &__btn {
+    align-self: flex-end;
+  }
+}
+.h3 {
+}
