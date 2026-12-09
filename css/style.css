@@ -221,10 +221,10 @@ h6 {
   max-width: -webkit-max-content;
   max-width: -moz-max-content;
   max-width: max-content;
-  -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
-          box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.51);
-  background-color: rgba(204, 200, 200, 0.81);
-  backdrop-filter: blur(12px);
+  -webkit-box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
+          box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.51);
+  background-color: rgba(251, 191, 191, 0.81);
+  backdrop-filter: blur(6px);
 }
 
 .header__submenu-links {
@@ -266,15 +266,19 @@ h6 {
   width: 100%;
   padding-bottom: 10px;
   border-bottom: 1px solid rgba(68, 68, 68, 0.3);
-  color: #000;
+  color: #2f2929;
 }
 
-.header__submenu-link:hover {
+.header__submenu-link a {
+  padding: 1px;
+}
+
+.header__submenu-link a:hover {
   color: var(--button) !important;
   font-weight: 500;
-  -webkit-transform: scale(1.1);
-      -ms-transform: scale(1.1);
-          transform: scale(1.1);
+  -webkit-transform: scale(1.03);
+      -ms-transform: scale(1.03);
+          transform: scale(1.03);
 }
 
 .header__actions {
@@ -718,6 +722,60 @@ h6 {
   -webkit-transform: scale(1.5);
       -ms-transform: scale(1.5);
           transform: scale(1.5);
+}
+
+.breadcrumbs {
+  padding: 12px 0;
+}
+
+.breadcrumbs__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: end;
+  gap: 8px;
+}
+
+.breadcrumbs__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.breadcrumbs__item:not(:last-child)::after {
+  content: "›";
+  font-size: 16px;
+}
+
+.breadcrumbs__link {
+  -webkit-transition: color 0.2s ease;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbs__link:hover {
+  color: var(--button);
+  -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+          transform: scale(1.05);
+  font-weight: 500;
+}
+
+.breadcrumbs__item--current {
+  color: var(--accentColor);
+  font-weight: 900;
 }
 
 .no-webp .hero{
@@ -2301,6 +2359,83 @@ h6 {
   text-align: justify;
 }
 
+.toviswhat__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.tovcards__container {
+  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+
+.tovcards__container p {
+  text-align: center;
+}
+
+.tovcards__cards {
+  display: -ms-grid;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 16px;
+  padding-top: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  padding: 16px;
+}
+
+.tovcards__card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f6ede5;
+  -webkit-box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.31);
+          box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.31);
+}
+
+.tovcards__card-title {
+  text-align: center;
+  font-weight: 600;
+}
+
+.tovcards__card-list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.tovcards__card-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--button);
+}
+
 .tovforwho__container {
   padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
   display: -webkit-box;
@@ -2347,6 +2482,7 @@ h6 {
 
 .tovforwho__card-name {
   text-align: center;
+  font-weight: 700;
 }
 
 .tovforwho__card-price {
@@ -2358,6 +2494,7 @@ h6 {
 .tovforwho__card-remark {
   text-align: center;
   font-size: 16px;
+  font-weight: 600;
 }
 
 .tovforwho__remark span {
@@ -2418,6 +2555,30 @@ h6 {
   line-height: 1.5;
   font-weight: 500;
   text-align: justify;
+}
+
+.tovcost__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+  line-height: 1.5;
+}
+
+.tovcost__list li {
+  width: 1000px;
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+  text-align: justify;
+}
+
+.tovcost__list li span {
+  font-weight: 700;
 }
 
 .tovcall {
@@ -2576,7 +2737,7 @@ h6 {
 
 .servicescards {
   border-radius: 16px;
-  padding: calc(10px + 10 * (100vw - 320px) / (1920 - 320));
+  padding: calc(0px + 20 * (100vw - 320px) / (1920 - 320));
   -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
           box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
 }
@@ -3192,6 +3353,11 @@ html {
   .servicescards {
     background: none !important;
   }
+
+  .servicescards__container {
+    padding-left: 1px !important;
+    padding-right: 1px !important;
+  }
 }
 
 @media (max-width: 989px) {
@@ -3290,14 +3456,20 @@ html {
   .forWho-outsourcing__card {
     width: 390px;
   }
+
+  .tovcards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    padding: 2px;
+  }
+
+  .servicescards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    padding: 2px;
+  }
 }
 
 @media (max-width: 390px) {
   .price-outsourcing__cards {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  }
-
-  .servicescards__cards {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }
 }
@@ -3305,6 +3477,28 @@ html {
 @media (max-width: 375px) {
   .forWho-outsourcing__card {
     width: 340px;
+  }
+
+  .tovcards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    padding: 0px;
+  }
+
+  .servicescards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    padding: 0px;
+  }
+}
+
+@media (max-width: 320px) {
+  .tovcards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+    padding: 0px;
+  }
+
+  .servicescards__cards {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 0px;
   }
 }
 
