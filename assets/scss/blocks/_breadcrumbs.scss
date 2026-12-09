@@ -1,0 +1,47 @@
+@use "../utils/_mixins" as mh;
+
+.breadcrumbs {
+  padding: 12px 0;
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: end;
+    gap: 8px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    // color: #8b8277;
+
+    &:not(:last-child)::after {
+      content: "›";
+      // color: #b5aca1;
+      font-size: 16px;
+    }
+
+    &--current {
+   
+    }
+  }
+
+  &__link {
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--button);
+      transform: scale(1.05);
+      font-weight: 500;
+    }
+  }
+
+  &__item--current {
+    color: var(--accentColor);
+    font-weight: 900;
+  }
+}

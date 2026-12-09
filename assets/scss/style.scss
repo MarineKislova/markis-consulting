@@ -7,6 +7,7 @@
 // блоки
 @use "blocks/_header.scss";
 @use "blocks/_footer.scss";
+@use "blocks/_breadcrumbs.scss";
 @use "blocks/_hero.scss";
 @use "blocks/_types-outsourcing.scss";
 @use "blocks/_intro-outsourcing.scss";
@@ -34,6 +35,8 @@
 @use "blocks/_fopcall.scss";
 @use "blocks/_tovhero.scss";
 @use "blocks/_tovintro.scss";
+@use "blocks/_toviswhat.scss";
+@use "blocks/_tovcards.scss";
 @use "blocks/_tovforwho.scss";
 @use "blocks/_tovsuprovid.scss";
 @use "blocks/_tovcost.scss";
