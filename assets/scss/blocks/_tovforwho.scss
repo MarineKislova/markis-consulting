@@ -55,6 +55,10 @@
     font-weight: 600;
   }
 
+  &__card-btn{
+    align-self: center;
+  }
+
   &__remark {
     span {
       color: var(--button);
