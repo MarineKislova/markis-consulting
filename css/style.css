@@ -1539,6 +1539,7 @@ h6 {
   gap: 24px;
   background-color: rgba(248, 242, 235, 0.8);
   backdrop-filter: blur(5px) saturate(180%);
+  padding: 20px;
   -webkit-box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
           box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.31);
   padding: 24px;
@@ -1556,6 +1557,8 @@ h6 {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
   gap: 16px;
   -webkit-box-pack: center;
       -ms-flex-pack: center;
@@ -2497,6 +2500,12 @@ h6 {
   font-weight: 600;
 }
 
+.tovforwho__card-btn {
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+}
+
 .tovforwho__remark span {
   color: var(--button);
   font-weight: 600;
@@ -3319,6 +3328,10 @@ html {
   .no-webp .contact-outsourcing__container{
     background: url(../../img/contact-removebg-preview.png) left bottom/auto 70% no-repeat; }
 
+  .contact-outsourcing__left {
+    max-width: 800px;
+  }
+
   .contact-outsourcing__right {
     display: none;
   }
@@ -3453,8 +3466,8 @@ html {
 }
 
 @media (max-width: 425px) {
-  .forWho-outsourcing__card {
-    width: 390px;
+  .forWho-outsourcing__cards {
+    grid-template-columns: repeat(auto-fit, minmax(375px, 1fr));
   }
 
   .tovcards__cards {
@@ -3475,8 +3488,8 @@ html {
 }
 
 @media (max-width: 375px) {
-  .forWho-outsourcing__card {
-    width: 340px;
+  .forWho-outsourcing__cards {
+    grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
   }
 
   .tovcards__cards {
@@ -3491,6 +3504,10 @@ html {
 }
 
 @media (max-width: 320px) {
+  .forWho-outsourcing__cards {
+    grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+  }
+
   .tovcards__cards {
     grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
     padding: 0px;
