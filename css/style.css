@@ -2528,6 +2528,10 @@ h6 {
   line-height: 1.5;
 }
 
+.tovsuprovid__container p {
+  max-width: 750px;
+}
+
 .tovsuprovid__list li {
   position: relative;
   padding-left: 18px;
@@ -2893,6 +2897,7 @@ body {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 100px;
 }
 
 .wrapper {
