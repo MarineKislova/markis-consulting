@@ -17,6 +17,10 @@
     @media (max-width: 990px) {
       background: none !important;
     }
+
+    p {
+      max-width: 750px;
+    }
   }
 
   &__title {
