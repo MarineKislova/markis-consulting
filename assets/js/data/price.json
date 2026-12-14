@@ -1,0 +1,19 @@
+{
+  "fopfirstprice": 990,
+  "fopsecondprice": 1270,
+  "fopthirdprice": 1585,
+  "fopthirdpdvprice": 3810,
+  "fopcommonprice": 6346,
+  "tovthirdprice": 5075,
+  "tovcommonprice": 8245,
+  "tovbezdiialnostiprice": 4500,
+  "consultprice": 880,
+  "salaryprice": 360,
+  "pdvprice": 5710,
+  "zvitprice": 1755,
+  "unblockingprice": 1455,
+  "zerozvitprice": 870,
+  "productformprice": 3170,
+  "zvitfopprice": 1270,
+  "zvittovprice": 1900
+}

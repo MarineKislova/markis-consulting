@@ -1,10 +1,14 @@
 import * as commonFunctions from "./modules/functions.js";
 import { initAccordionFAQ } from "./modules/accordeonFAQ.js";
+import { initPrices } from './modules/price.js';
 
 commonFunctions.isWebp();
 
 document.addEventListener("DOMContentLoaded", () => {
   "use strict";
+
+  //price
+  initPrices();
 
   // Универсальная функция выпадающих меню (ТОЛЬКО ПО КЛИКУ)
   function initDropdown(parentSelector, buttonSelector, submenuSelector) {

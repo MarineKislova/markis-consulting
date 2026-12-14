@@ -51,6 +51,7 @@
 
   &__menu-link {
     position: relative;
+    font-weight: 600;
     &:hover {
       color: palevioletred; //!макет
     }
@@ -186,9 +187,12 @@
     margin: 0;
     padding: 5px 0;
     list-style: none;
-    background: #fff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); //!макет
     z-index: 50;
+    background-color: rgba(231, 197, 151, 0.7) !important;
+    backdrop-filter: blur(6px);
+    border-radius: 8px;
+    box-shadow: 0px 3px 5px rgba(84, 83, 68, 0.91);
 
     // Анимация скрытия/появления (ваша база)
     opacity: 0;
@@ -205,7 +209,7 @@
   }
 
   &__lang-item {
-    padding: 0; // Сбрасываем лишнее, так как отступы теперь внутри ссылок
+    // padding: 0; // Сбрасываем лишнее, так как отступы теперь внутри ссылок
     font-weight: 500;
     @include mh.adaptiv-value("font-size", 18, 13, 0); //!макет
 
@@ -217,14 +221,20 @@
       color: inherit;
       white-space: nowrap;
       transition: background-color 0.2s ease;
+      font-weight: 600;
 
       &:hover {
-        background-color: rgba(0, 0, 0, 0.05); //!макет
+        // background-color: rgba(0, 0, 0, 0.05); //!макет
+        font-weight: 700;
+        transform: scale(1.08);
       }
     }
   }
 
   &__btn {
+    background-color: #d5b68b !important;
+    color: #2f2929 !important;
+    font-weight: 600 !important;
     @media (max-width: 990px) {
       display: none;
     }
@@ -310,7 +320,7 @@
   padding: 50px 20px 40px; //!макет
   overflow-y: auto;
   z-index: 2000;
-
+  font-weight: 600;
   opacity: 0;
   visibility: hidden;
   transition: all 0.3s ease;
@@ -344,6 +354,7 @@
 
   &__nav-dropdown {
     padding-left: 20px; //!макет
+    font-weight: 600;
 
     // стрелка вниз через after
     &::after {
