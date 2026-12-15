@@ -1,47 +1,818 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
-  <meta
-    name="description"
-    content="
-Бухгалтер для ФЛП: ведение учета, налоговая отчетность, консультации. ✍ Онлайн сопровождение с гарантией качества. Работаем по всей Украине! Ведение бухгалтерии ФЛП 1,2,3 группа ☎️ +38 (068) 803 92 56"
-  />
-  <meta
-    name="keywords"
-    content="бухгалтерские услуги ФЛП, бухгалтерское обслуживание ФЛП, бухгалтерия для индивидуальных предпринимателей, бухгалтерские услуги, бухгалтерия для предприятий, бухгалтерское обслуживание, бухгалтерия, консультативные услуги, кадровый учет, ведение учета, налоговые отчеты, налоговая отчетность, финансовая отчетность, автоматизация бухгалтерии, кадровая учетная документация"
-  />
-  <link rel="stylesheet" href="../css/style.min.css?_v=20261214172026" />
-  <title>Бухгалтер для ФЛП, ведение бухгалтерского учета ФЛП</title>
-</head>
+  <meta name="robots" content="noindex, nofollow" />
 
+  <link rel="canonical" href="https://markisconsulting.com.ua/ru/" />
+  <link rel="alternate" hreflang="uk" href="https://markisconsulting.com.ua/" />
+  <link rel="alternate" hreflang="ru" href="https://markisconsulting.com.ua/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://markisconsulting.com.ua/" />
+
+  <link rel="icon" type="image/png" href="/img/Logo_Favicon-removebg-preview.png" />
+
+  <!-- icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261215151218" />
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261215151218"
+    rel="stylesheet"
+  />
+
+  <!-- скрипты  -->
+  <script src="https://www.google.com/recaptcha/api.js?_v=20261215151218" async defer></script>
+
+  <!-- style -->
+  <link rel="stylesheet" href="/css/style.min.css?_v=20261215151218" />
+  <title>Бухгалтерские услуги и сопровождение для ООО и ФЛП | Markis Consulting</title>
+  <meta name="description" content="Бухгалтерские услуги и сопровождение для ООО и ФЛП по всей Украине. Мы не гадаем на цифрах, мы их уравновешиваем в балансе." />
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Markis Consulting" />
+  <meta property="og:locale" content="ru_UA" />
+  <meta property="og:locale:alternate" content="uk_UA" />
+  <meta property="og:title" content="Бухгалтерские услуги и сопровождение для ООО и ФЛП | Markis Consulting" />
+  <meta property="og:description" content="Бухгалтерские услуги и сопровождение для ООО и ФЛП по всей Украине. Мы не гадаем на цифрах, мы их уравновешиваем в балансе." />
+  <meta property="og:url" content="https://markisconsulting.com.ua/ru/" />
+  <meta property="og:image" content="https://markisconsulting.com.ua/img/markis.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Бухгалтерские услуги и сопровождение для ООО и ФЛП | Markis Consulting" />
+  <meta name="twitter:description" content="Бухгалтерские услуги и сопровождение для ООО и ФЛП по всей Украине. Мы не гадаем на цифрах, мы их уравновешиваем в балансе." />
+  <meta name="twitter:image" content="https://markisconsulting.com.ua/img/markis.webp" />
+</head>
   <body>
     <div class="wrapper">
       <main class="content">
-        <header>
+        <header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/ru/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo" /></picture></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/ru/">Главная</a></li>
+
+        <!-- пункт меню с выпадающим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Сопровождение</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="tov.html">Сопровождение ООО</a></li>
+              <li class="header__submenu-link"><a href="tovbezdiialnosti.html">ООО без деятельности</a></li>
+              <li class="header__submenu-link"><a href="fopfirst.html">ФЛП 1 группа</a></li>
+              <li class="header__submenu-link"><a href="fopsecond.html">ФЛП 2 группа</a></li>
+              <li class="header__submenu-link"><a href="fopthird.html">ФЛП 3 группа без НДС</a></li>
+              <li class="header__submenu-link"><a href="fopthirdpdv.html">ФЛП 3 группа с НДС</a></li>
+              <li class="header__submenu-link"><a href="fopcommon.html">ФЛП на общей системе</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадающим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="service-submenu">Услуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="../consultation.html">Консультация бухгалтера</a></li>
+              <li class="header__submenu-link"><a href="../salary.html">Заработная плата и кадровый учет</a></li>
+              <li class="header__submenu-link"><a href="../valueaddedtax.html">Учет НДС</a></li>
+              <li class="header__submenu-link"><a href="../zvitnist.html">Отчетность ФЛП и ООО</a></li>
+              <li class="header__submenu-link"><a href="../services.html#unblocking">Разблокировка НН</a></li>
+              <li class="header__submenu-link"><a href="services.html">Все услуги →</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link" style="display: none"><a href="about.html">О нас</a></li>
+        <li class="header__menu-link"><a href="index.html#priceonmain">Цены</a></li>
+        <li class="header__menu-link"><a href="/ru/#contact">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="/ru">Главная</a></li>
+
+          <!-- пункт меню с выпадающим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Сопровождение</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="tov.html">Сопровождение ООО</a></li>
+              <li class="mobile-menu__submenu-link"><a href="tovbezdiialnosti.html">ООО без деятельности</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopfirst.html">ФЛП 1 группа</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopsecond.html">ФЛП 2 группа</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthird.html">ФЛП 3 группа без НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthirdpdv.html">ФЛП 3 группа с НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopcommon.html">ФЛП на общей системе</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадающим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Услуги</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="../consultation.html">Консультация бухгалтера</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../salary.html">Заработная плата и кадровый учет</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../valueaddedtax.html">Учет НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../zvitnist.html">Отчетность ФЛП и ООО</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../services.html#unblocking">Разблокировка налоговых накладных</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../services.html">Все услуги →</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link" style="display: none"><a href="about.html">О нас</a></li>
+          <li class="mobile-menu__nav-link"><a href="index.html#priceonmain">Цены</a></li>
+          <li class="mobile-menu__nav-link"><a href="/ru/#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">RU</button>
+
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/" hreflang="uk" lang="uk">UA</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="tel:+380685221952">+38 068 522 19 52</a></button>
+    </div>
+  </div>
+  <!-- end header -->
 </header>
 
         <!--  -->
-        <div class="main">
-          <h1>Бухгалетр ФОП, ведение бухгалтерского учета ФОП</h1>
-          <div class="mainRu">
-            <div class="mainRu__container">
-              <div class="mainRu__body">
-                <h2>Привет, это русская версия сайта бухгалтерии ФОП.</h2>
-                <p>Это место для вашего текста, который будет отображаться на русском языке.</p>
-                <p>
-                  Вы можете добавить ссылки на другие страницы вашего сайта, сделав их активными внутри этого текста.
-                </p>
+
+        <!-- hero section -->
+        <div class="hero">
+          <div class="hero__container">
+            <h1>Бухгалтерское сопровождение ФЛП и ООО</h1>
+            <h3>Точность. Надежность. Поддержка вашего бизнеса.</h3>
+            <a class="hero__lead" href="#contact">Получить консультацию</a>
+            <div class="hero__cards">
+              <div class="hero__card">
+                <picture><source srcset="../img/hero-1-removebg.webp" type="image/webp"><img src="../img/hero-1-removebg.png" alt="hero-1" /></picture>
+                <p>Ведение учета</p>
+              </div>
+              <div class="hero__card">
+                <picture><source srcset="../img/hero-2-removebg.webp" type="image/webp"><img src="../img/hero-2-removebg.png" alt="hero-2" /></picture>
+                <p>Отчетность</p>
+              </div>
+              <div class="hero__card">
+                <picture><source srcset="../img/hero-3-removebg.webp" type="image/webp"><img src="../img/hero-3-removebg.png" alt="hero-3" /></picture>
+                <p>Консультации</p>
+              </div>
+              <div class="hero__card">
+                <picture><source srcset="../img/hero-4-removebg.webp" type="image/webp"><img src="../img/hero-4-removebg.png" alt="hero-4" /></picture>
+                <p>Индивидуальный подход</p>
               </div>
             </div>
           </div>
         </div>
-        <!--  -->
-        <footer></footer>
+
+        <div class="main__container">
+          <section class="types-outsourcing">
+            <div class="types-outsourcing__container">
+              <h2 class="h2">Виды бухгалтерского аутсорсинга</h2>
+              <div class="types-outsourcing__cards">
+                <div class="types-outsourcing__card">
+                  <h3 class="h3">Частичный бухгалтерский аутсорсинг</h3>
+                  <p>
+                    Этот формат сотрудничества предполагает передачу внешнему бухгалтеру отдельных участков учета. Это может быть начисление заработной платы, подготовка налоговой отчетности, ведение кадровых документов, учет первичной документации или другие конкретные задачи. При этом основной
+                    бухгалтерский учет остается в вашей компании.
+                  </p>
+                  <p><span>Кому подходит:</span> предприятиям, у которых есть собственный бухгалтер, но они хотят снизить его нагрузку, передав часть рутинных процессов на аутсорсинг.</p>
+                </div>
+                <div class="types-outsourcing__card">
+                  <h3 class="h3">Полное бухгалтерское сопровождение</h3>
+                  <p>
+                    Все бухгалтерские, налоговые и кадровые вопросы берет на себя внешний специалист. Мы ведем учет, готовим и подаем отчетность, контролируем сроки уплаты налогов, консультируем по изменениям в законодательстве и взаимодействуем с контролирующими органами в рамках бухгалтерского
+                    сопровождения.
+                  </p>
+                  <p><span>Кому подходит:</span> ФЛП, недавно созданным компаниям, малому и среднему бизнесу, которым не нужен штатный бухгалтер или которые стремятся оптимизировать расходы.</p>
+                </div>
+                <div class="types-outsourcing__card">
+                  <h3 class="h3">Бухгалтерские консультации</h3>
+                  <p>
+                    Если вам нужен профессиональный совет по отдельному вопросу, не обязательно заключать договор на постоянное обслуживание. Мы поможем разобраться со сложными ситуациями, изменениями законодательства, налогообложением, ведением учета, выбором системы налогообложения или подготовкой
+                    к проверкам.
+                  </p>
+                  <p><span>Кому подходит:</span> предпринимателям, руководителям компаний и штатным бухгалтерам, которым необходимо экспертное мнение или проверка правильности своих действий.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="intro-outsourcing">
+            <div class="intro-outsourcing__container">
+              <p>Ведение бухгалтерии для ФЛП — это не только подготовка и подача отчетности. Важно вовремя рассчитывать налоги, контролировать сроки их уплаты, следить за изменениями законодательства и правильно вести учет в соответствии с особенностями деятельности предпринимателя.</p>
+              <p>Бухгалтер помогает избегать ошибок и лишних рисков, контролирует основные бухгалтерские вопросы и освобождает предпринимателя от ежедневной работы с цифрами, отчетами и налогами. Вы можете сосредоточиться на своем бизнесе, зная, что бухгалтерия под контролем.</p>
+            </div>
+          </section>
+
+          <section class="servise-outsourcing">
+            <div class="servise-outsourcing__container">
+              <h2 class="servise-outsourcing__title h2">Бухгалтерские услуги для вашего бизнеса</h2>
+              <!-- <div class="servise-outsourcing__img"><picture><source srcset="../img/service-fop.webp" type="image/webp"><img src="../img/service-fop.png" alt="servise" /></picture></div> -->
+              <div class="servise-outsourcing__body">
+                <div class="servise-outsourcing__left">
+                  <div class="servise-outsourcing__left-img"><picture><source srcset="../img/service-fop.webp" type="image/webp"><img src="../img/service-fop.png" alt="servise" /></picture></div>
+                  <h3 class="servise-outsourcing__left-title h3">БУХГАЛТЕРСКИЕ УСЛУГИ <span>ДЛЯ ФЛП</span></h3>
+                  <div class="servise-outsourcing__left-body">
+                    <div class="servise-outsourcing__left-left">
+                      <ul>
+                        <li>Бухгалтерское сопровождение для ФЛП 1, 2 и 3 группы</li>
+                        <li>Бухгалтерское сопровождение ФЛП с наемными сотрудниками</li>
+                        <li>Консультации</li>
+                        <li>Кадровый учет и заработная плата</li>
+                      </ul>
+                    </div>
+                    <div class="servise-outsourcing__left-right">
+                      <ul>
+                        <li>Консультации и сопровождение ПРРО</li>
+                        <li>НДС (в том числе разблокировка налоговых накладных)</li>
+                        <li>Товарный учет</li>
+                        <li>ВЭД</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <a href="services.html" class="servise-outsourcing__left-btn btn">Услуги ФЛП</a>
+                </div>
+                <div class="servise-outsourcing__right">
+                  <div class="servise-outsourcing__right-img"><picture><source srcset="../img/service-tov.webp" type="image/webp"><img src="../img/service-tov.png" alt="servise" /></picture></div>
+                  <h3 class="servise-outsourcing__right-title h3">БУХГАЛТЕРСКИЕ УСЛУГИ ДЛЯ <span>ЮРЛИЦ</span></h3>
+                  <div class="servise-outsourcing__right-list">
+                    <ul>
+                      <li>Бухгалтерские услуги для ООО без НДС</li>
+                      <li>Бухгалтерские услуги для ООО с НДС (в том числе разблокировка налоговых накладных)</li>
+                      <li>Консультации</li>
+                      <li>Кадровый учет и заработная плата</li>
+                      <li>ВЭД</li>
+                    </ul>
+                  </div>
+                  <a href="services.html" class="servise-outsourcing__right-btn btn">Услуги ООО</a>
+                </div>
+              </div>
+              <div class="servise-outsourcing__bottom">Также предоставляем другие бухгалтерские и сопутствующие услуги в соответствии со спецификой деятельности и потребностями вашего бизнеса.</div>
+            </div>
+          </section>
+
+          <section class="forWho-outsourcing">
+            <div class="forWho-outsourcing__container">
+              <h2 class="h2">Кому подходит бухгалтерский аутсорсинг</h2>
+              <h4 class="h4">Если вашему бизнесу не нужен большой штат бухгалтеров, а вы хотите получить профессиональное сопровождение без затрат на содержание собственной бухгалтерской службы, бухгалтерский аутсорсинг станет эффективным решением.</h4>
+              <div class="forWho-outsourcing__cards">
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-user"></i> ФЛП (1 - 3 гр)</div>
+                  <div class="forWho-outsourcing__card-text">Для предпринимателей, которые хотят передать бухгалтерию профессионалам и сосредоточиться на развитии бизнеса.</div>
+                </div>
+
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-building"></i>ООО с небольшим и средним документооборотом</div>
+                  <div class="forWho-outsourcing__card-text">Для компаний, которым нецелесообразно содержать собственную бухгалтерскую службу.</div>
+                </div>
+
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-rocket"></i>Стартапы и новый бизнес</div>
+                  <div class="forWho-outsourcing__card-text">Для тех, кто только начинает деятельность и хочет сразу правильно организовать учет.</div>
+                </div>
+
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-cart-shopping"></i>E-commerce</div>
+                  <div class="forWho-outsourcing__card-text">Для бизнеса с онлайн-продажами, маркетплейсами, службами доставки и электронными платежами.</div>
+                </div>
+
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-handshake"></i>Компании сферы услуг</div>
+                  <div class="forWho-outsourcing__card-text">Для IТ, консалтинга, маркетинга, образования, медицины, салонов красоты и других сервисных компаний.</div>
+                </div>
+
+                <div class="forWho-outsourcing__card">
+                  <div class="forWho-outsourcing__card-title"><i class="fa-solid fa-chart-line"></i>Развивающийся бизнес</div>
+                  <div class="forWho-outsourcing__card-text">Для компаний, которые растут, увеличивают объем операций или нанимают сотрудников и нуждаются в надежном бухгалтерском сопровождении.</div>
+                </div>
+              </div>
+              <div class="forWho-outsourcing__lead">
+                <div class="forWho-outsourcing__lead-img">
+                  <picture><source srcset="../img/forWho-outsourcing-removebg-preview.webp" type="image/webp"><img src="../img/forWho-outsourcing-removebg-preview.png" alt="" /></picture>
+                </div>
+                <div class="forWho-outsourcing__lead-body">
+                  <h3 class="h3">Не уверены, подойдет ли аутсорсинг именно вашему бизнесу?</h3>
+                  <p>Мы проанализируем особенности вашей деятельности, документооборот и потребности компании и предложим оптимальный формат сотрудничества — от отдельных бухгалтерских услуг до полного бухгалтерского и кадрового сопровождения.</p>
+                  <a class="forWho-outsourcing__lead-btn btn" href="#contact">Заказать консультацию</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="price-outsourcing" id="priceonmain">
+            <div class="price-outsourcing__container">
+              <h2 class="price-outsourcing__title h2">Прозрачные цены на бухгалтерское сопровождение</h2>
+              <div class="price-outsourcing__subtitle">
+                <p>Стоимость бухгалтерского сопровождения зависит от формы бизнеса, системы налогообложения, количества операций, сотрудников, НДС, РРО/ПРРО и других особенностей.</p>
+                <p>Выберите подходящий формат сопровождения или обратитесь за индивидуальным расчетом стоимости.</p>
+              </div>
+              <div class="price-outsourcing__cards">
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">ФЛП 1 группа</h3>
+                  <div class="price-outsourcing__card-subtitle">Предприниматели на фиксированном едином налоге без НДС</div>
+                  <div class="price-outsourcing__card-price">от <span id="fopfirstprice">3830</span> грн/месяц</div>
+                  <a href="fopfirst.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">ФЛП 2 группа</h3>
+                  <div class="price-outsourcing__card-subtitle">Предприниматели со ставкой налога до 20% от МЗП без НДС</div>
+                  <div class="price-outsourcing__card-price">от <span id="fopsecondprice">3830</span> грн/месяц</div>
+                  <a href="fopsecond.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">ФЛП 3 группа</h3>
+                  <div class="price-outsourcing__card-subtitle">ФЛП на 5% без регистрации плательщиком НДС</div>
+                  <div class="price-outsourcing__card-price">от <span id="fopthirdprice">3830</span> грн/месяц</div>
+                  <a href="fopthird.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">ФЛП 3 группа + НДС</h3>
+                  <div class="price-outsourcing__card-subtitle">ФЛП — плательщик НДС: декларация, ЕРНН, регистрация накладных</div>
+                  <div class="price-outsourcing__card-price">от <span id="fopthirdpdvprice">3830</span> грн/месяц</div>
+                  <a href="fopthirdpdv.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">ФЛП на общей системе</h3>
+                  <div class="price-outsourcing__card-subtitle">Наиболее сложная форма налогообложения с полным ведением учета доходов и расходов</div>
+                  <div class="price-outsourcing__card-price">от <span id="fopcommonprice">3830</span> грн/месяц</div>
+                  <a href="fopcommon.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+                <div class="price-outsourcing__card">
+                  <h3 class="price-outsourcing__card-title">Сопровождение ООО</h3>
+                  <div class="price-outsourcing__card-subtitle">Бухгалтерский учет ООО на упрощенной и общей системах налогообложения</div>
+                  <div class="price-outsourcing__card-price">от <span id="tovthirdprice">3830</span> грн/месяц</div>
+                  <a href="tov.html" class="price-outsourcing__card-btn btn">О сопровождении</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="why-outsourcing">
+            <div class="why-outsourcing__container">
+              <h2 class="h2">Почему бухгалтерский аутсорсинг — это выгодное решение</h2>
+              <h3 class="h3">Делегируя бухгалтерский учет профессионалам, вы получаете не только правильное ведение документов, но и больше времени для развития собственного бизнеса. Ниже — основные преимущества бухгалтерского сопровождения.</h3>
+              <div class="why-outsourcing__cards">
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-piggy-bank"></i>
+                    <p>Экономия средств</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Не нужно содержать штатного бухгалтера, оборудовать рабочее место, покупать программы и оплачивать отпуска, больничные и другие расходы, связанные с трудоустройством.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <p>Программное обеспечение</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>В работе используются лицензионные профессиональные программы для бухгалтерского и налогового учета. Вам не нужно покупать их или оплачивать обновления.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <p>Профессиональная экспертиза</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Налоговое законодательство постоянно меняется. Мы следим за нововведениями и учитываем их в работе, чтобы ваш учет соответствовал действующим требованиям.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <p>Меньше рисков</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Качественное бухгалтерское сопровождение помогает избегать ошибок, штрафов и просрочки отчетности. Ответственность определяется договором.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    <p>Непрерывное обслуживание</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Не придется искать замену бухгалтеру на время отпуска, больничного или увольнения. Бухгалтерское сопровождение осуществляется без перерывов.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <p>Масштабируемость</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Объем услуг меняется вместе с развитием бизнеса. При увеличении документооборота или появлении новых направлений бухгалтерское сопровождение легко адаптируется к вашим потребностям.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-comments"></i>
+                    <p>Поддержка и консультации</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Вы всегда можете получить консультацию по налогообложению, отчетности, ПРРО, оформлению сотрудников и другим бухгалтерским вопросам, возникающим в работе.</p>
+                  </div>
+                </div>
+                <div class="why-outsourcing__card">
+                  <h4 class="why-outsourcing__card-title">
+                    <i class="fa-solid fa-clock"></i>
+                    <p>Больше времени для бизнеса</p>
+                  </h4>
+                  <div class="why-outsourcing__card-text">
+                    <p>Пока мы занимаемся бухгалтерией, вы можете сосредоточиться на клиентах, продажах и развитии компании, не тратя время на отчетность и текущий учет.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="why-outsourcing__forWho">
+                <picture><source srcset="../img/why-outsourcing1.webp" type="image/webp"><img src="../img/why-outsourcing1.png" alt="why-outsourcing" /></picture>
+                <div class="why-outsourcing__forWho-body">
+                  <h3 class="h3">Когда штатный бухгалтер может быть лучшим решением</h3>
+                  <p>
+                    Бухгалтерский аутсорсинг подходит большинству ФЛП и малому и среднему бизнесу. В то же время для крупных предприятий с очень большим документооборотом, большим количеством сотрудников или сложными внутренними процессами целесообразно иметь собственную бухгалтерскую службу или
+                    сочетать ее работу с консультационной поддержкой внешних специалистов.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="howWorking-outsourcing">
+            <div class="howWorking-outsourcing__container">
+              <h2 class="h2">Как мы работаем</h2>
+              <div class="howWorking-outsourcing__cards">
+                <div class="howWorking-outsourcing__card">
+                  <h3 class="howWorking-outsourcing__card-title">Знакомство</h3>
+                  <div class="howWorking-outsourcing__card-text">Онлайн-встреча для анализа вашего бизнеса, особенностей деятельности, системы налогообложения и текущих потребностей в бухгалтерском сопровождении. Обсуждаем ваши задачи, объемы работы и ожидания от сотрудничества.</div>
+                </div>
+                <div class="howWorking-outsourcing__card">
+                  <h3 class="howWorking-outsourcing__card-title">Предложение</h3>
+                  <div class="howWorking-outsourcing__card-text">Расчет стоимости бухгалтерского сопровождения и подготовка индивидуального коммерческого предложения по результатам встречи. Определяем перечень услуг, объем работ и формат дальнейшего взаимодействия.</div>
+                </div>
+                <div class="howWorking-outsourcing__card">
+                  <h3 class="howWorking-outsourcing__card-title">Договор и оплата</h3>
+                  <div class="howWorking-outsourcing__card-text">
+                    Согласовываем условия сотрудничества, перечень услуг, их стоимость и порядок взаимодействия. После согласования всех деталей заключаем договор на бухгалтерское сопровождение и производится предоплата за выбранный период обслуживания.
+                  </div>
+                </div>
+                <div class="howWorking-outsourcing__card">
+                  <h3 class="howWorking-outsourcing__card-title">Сопровождение</h3>
+                  <div class="howWorking-outsourcing__card-text">Берем бухгалтерские процессы под контроль: ведение учета, кадровый учет, расчет налогов и заработной платы, подготовку и своевременную сдачу отчетности, контроль сроков и текущие консультации.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="howProvided-outsourcing">
+            <div class="howProvided-outsourcing__container">
+              <h2 class="h2">Как происходит удаленное обслуживание?</h2>
+              <div class="howProvided-outsourcing__content">
+                <div class="howProvided-outsourcing__cards">
+                  <div class="howProvided-outsourcing__card">
+                    <div class="howProvided-outsourcing__number">1</div>
+                    <div class="howProvided-outsourcing__body">
+                      <div class="howProvided-outsourcing__body-title">Передача документов</div>
+                      <div class="howProvided-outsourcing__body-text">Вы передаете первичные документы в удобном для вас формате — скан-копиями, фото или электронными документами. Для обмена документами используем согласованные с вами каналы связи и электронный документооборот (ЭДО).</div>
+                    </div>
+                  </div>
+                  <div class="howProvided-outsourcing__card">
+                    <div class="howProvided-outsourcing__number">2</div>
+                    <div class="howProvided-outsourcing__body">
+                      <div class="howProvided-outsourcing__body-title">Проверка и учет</div>
+                      <div class="howProvided-outsourcing__body-text">Полученные документы проверяются, хозяйственные операции отражаются в учете, контролируется правильность и полнота данных.</div>
+                    </div>
+                  </div>
+                  <div class="howProvided-outsourcing__card">
+                    <div class="howProvided-outsourcing__number">3</div>
+                    <div class="howProvided-outsourcing__body">
+                      <div class="howProvided-outsourcing__body-title">Текущая коммуникация</div>
+                      <div class="howProvided-outsourcing__body-text">Все рабочие вопросы решаем дистанционно: по телефону, на онлайн-встрече или в мессенджере. Вы можете обратиться по вопросам налогов, документов, расчетов или текущих хозяйственных операций.</div>
+                    </div>
+                  </div>
+                  <div class="howProvided-outsourcing__card">
+                    <div class="howProvided-outsourcing__number">4</div>
+                    <div class="howProvided-outsourcing__body">
+                      <div class="howProvided-outsourcing__body-title">Налоги и отчетность</div>
+                      <div class="howProvided-outsourcing__body-text">Рассчитываются налоги, готовится отчетность и согласовывается с вами перед отправкой в контролирующие органы. Контролируются сроки подачи отчетности и уплаты налогов.</div>
+                    </div>
+                  </div>
+                  <div class="howProvided-outsourcing__card">
+                    <div class="howProvided-outsourcing__number">5</div>
+                    <div class="howProvided-outsourcing__body">
+                      <div class="howProvided-outsourcing__body-title">Доступ к данным</div>
+                      <div class="howProvided-outsourcing__body-text">При необходимости может быть организован доступ к учетной системе. Возможность и условия такого доступа согласовываются до начала работы.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="contact-outsourcing" id="contact">
+            <div class="contact-outsourcing__container">
+              <div class="contact-outsourcing__title h2">Обсудим вашу ситуацию</div>
+              <div class="contact-outsourcing__subtitle">Есть вопросы по бухгалтерскому сопровождению или хотите узнать стоимость услуг?</div>
+              <div class="contact-outsourcing__body">
+                <div class="contact-outsourcing__left">
+                  <div class="contact-outsourcing__left-title">
+                    Первый звонок — без обязательств. <br />
+                    Расскажите о своем бизнесе — определим, как можем вам помочь.
+                  </div>
+
+                  <div class="contact-outsourcing__left-body">
+                    <div class="contact-outsourcing__contact">
+                      <a href="tel:+380685221952">+38 068 522 19 52</a>
+                      <a href="tel:+380955221952">+38 095 522 19 52</a>
+                      <div class="contact-outsourcing__contact-message">
+                        <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(5, 112, 80)"></i></a>
+                        <a href="viber://chat?number=%2B380685221952">
+                          <i class="fa-brands fa-viber" style="color: rgb(127, 101, 205)"></i>
+                        </a>
+                      </div>
+                      <a href="mailto:markis.consulting@gmail.com">markis.consulting@gmail.com</a>
+                    </div>
+                    <div class="contact-outsourcing__schedule">ПН - ПТ | 9.00 - 18.00 | для клиентов по всей Украине</div>
+                  </div>
+
+                  <div class="contact-outsourcing__message">
+                    <a class="contact-outsourcing__btn btn" href="viber://chat?number=%2B380685221952" target="_blank" rel="noopener noreferrer">Написать в Viber</a>
+                    <a class="contact-outsourcing__btn btn" href="https://wa.me/+380685221952" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+                  </div>
+                </div>
+                <div class="contact-outsourcing__right">
+                  <div class="contact-outsourcing__right-title">Или оставьте заявку</div>
+                  <form action="#" method="POST">
+                    <div class="form-group">
+                      <input type="text" id="text-modal" name="name" required placeholder=" " />
+                      <label for="text-modal">Ваше имя / Название компании</label>
+                    </div>
+
+                    <div class="form-group">
+                      <input type="tel" id="tel-modal" name="phone" required placeholder=" " />
+                      <label for="tel-modal">Телефон</label>
+                    </div>
+
+                    <div class="form-group">
+                      <select id="service-modal" name="service" required>
+                        <option value="" selected disabled></option>
+                        <option value="Бухгалтерское сопровождение ФЛП">Бухгалтерское сопровождение ФЛП</option>
+                        <option value="Бухгалтерское сопровождение ООО">Бухгалтерское сопровождение ООО</option>
+                        <option value="Налоговый учет">Налоговый учет</option>
+                        <option value="Кадровый учет и зарплата">Кадровый учет и зарплата</option>
+                        <option value="Консультация">Консультация</option>
+                        <option value="Другое">Другое</option>
+                      </select>
+                      <label for="service-modal">Какая услуга вас интересует?</label>
+                    </div>
+
+                    <div class="form-group">
+                      <textarea id="message-modal" name="message" placeholder=" "></textarea>
+                      <label for="message-modal">Сообщение</label>
+                    </div>
+
+                    <!--                     <div class="g-recaptcha" data-sitekey="ТВОЙ_SITE_KEY"></div> -->
+
+                    <button type="submit" class="submit-btn btn">Связаться</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="accordion-faq">
+            <div class="accordion-faq__container">
+              <div class="accordion-faq__title h2">FAQ</div>
+              <div class="accordion-faq__items">
+                <!-- item1 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Сколько стоит бухгалтерское обслуживание?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Стоимость зависит от формы бизнеса (ФЛП или ООО), системы налогообложения, вида деятельности, количества операций, наличия сотрудников, НДС, РРО/ПРРО и других особенностей работы. Стоимость определяется в зависимости от объема необходимых бухгалтерских услуг.</p>
+                  </div>
+                </div>
+                <!-- item2 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Что входит в бухгалтерское обслуживание?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>
+                      В зависимости от выбранного формата сопровождения это может включать ведение бухгалтерского и налогового учета, расчет налогов, подготовку и подачу отчетности, контроль сроков уплаты налогов и подачи отчетности, работу с Электронным кабинетом, консультации и другие необходимые
+                      бухгалтерские услуги.
+                    </p>
+                  </div>
+                </div>
+                <!-- item3 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Работаете ли вы с ФЛП и ООО?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>
+                      Да. Предоставляется бухгалтерское сопровождение ФЛП и ООО на различных системах налогообложения в соответствии с особенностями их деятельности. Можно ли передать бухгалтерию на обслуживание от другого бухгалтера? Да. Перед началом работы оценивается текущее состояние учета и
+                      отчетности. При необходимости выявляются ошибки, нерешенные вопросы и документы, которые нужно привести в порядок.
+                    </p>
+                  </div>
+                </div>
+                <!-- item4 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Можно ли вести бухгалтерский учет дистанционно?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Да. Бухгалтерское сопровождение может осуществляться дистанционно. Документы передаются в электронном виде, а рабочие вопросы решаются по телефону и онлайн.</p>
+                  </div>
+                </div>
+                <!-- item5 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Как происходит передача документов?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Документы передаются в электронном виде через согласованные каналы связи или системы электронного документооборота. Конкретный способ обмена документами согласовывается в начале работы.</p>
+                  </div>
+                </div>
+                <!-- item6 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Работаете ли вы с НДС?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Да. Предоставляется бухгалтерское сопровождение плательщиков НДС, в частности ведение учета операций, подготовка и подача необходимой отчетности и консультации по вопросам НДС.</p>
+                  </div>
+                </div>
+                <!-- item7 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Предоставляете ли вы услуги по РРО и ПРРО?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Да. Предоставляются консультации по применению РРО/ПРРО, организации работы и отражению операций, подлежащих фискализации.</p>
+                  </div>
+                </div>
+                <!-- item8 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Ведете ли вы бухгалтерию для интернет-магазинов?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Да. Возможно бухгалтерское сопровождение интернет-магазинов, в частности учет продаж, работа с ПРРО, различными способами оплаты, наложенным платежом и маркетплейсами.</p>
+                  </div>
+                </div>
+                <!-- item9 -->
+                <div class="accordion-faq__item accordion-faq-item">
+                  <div class="accordion-faq__item-header accordion-faq-toggle">
+                    <h3 class="accordion-faq__item-title">Как начать сотрудничество?</h3>
+                    <span class="accordion-faq__item-icon accordion-faq-icon">+</span>
+                  </div>
+                  <div class="accordion-faq__item-body">
+                    <p>Сначала обсуждаются особенности вашей деятельности и объем необходимого бухгалтерского сопровождения. После согласования условий заключается договор, определяется порядок обмена документами и начинается работа.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </main>
+
+      <!--  -->
+      <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__column">
+      <div class="footer__logo">
+        <a href="/ru/" aria-label="home"><picture><source srcset="../img/logo1-removebg-preview.webp" type="image/webp"><img src="../img/logo1-removebg-preview.png" alt="logo" /></picture></a>
+      </div>
+
+      <div class="footer__column-programs">MEDOC · BAS · СОТА <br> VCHASNO · PAPERLESS · CHECKBOX </div>
+
+      <div class="footer__column-text"></div>
     </div>
-    <script src="../js/app.min.js?_v=20261214172026"></script>
+    <div class="footer__column">
+      <p class="footer__column-title">Сопровождение и услуги</p>
+      <ul class="footer__column-list">
+        <li><a href="../fopfirst.html">ФЛП 1 группа</a></li>
+        <li><a href="../fopsecond.html">ФЛП 2 группа</a></li>
+        <li><a href="../fopthird.html">ФЛП 3 группа</a></li>
+        <li><a href="../fopthirdpdv.html">ФЛП 3 группа + НДС</a></li>
+        <li><a href="../fopcommon.html">ФЛП на общей системе</a></li>
+        <li><a href="../tov.html">Сопровождение ООО</a></li>
+        <li><a href="../tovbezdiialnosti.html">ООО без деятельности</a></li>
+        <li><a href="../services.html">Услуги</a></li>
+      </ul>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Часы работы</p>
+      <p class="footer__column-text">ПН - ПТ | 9.00 - 18.00 | для клиентов по всей Украине</p>
+      <div class="footer__column-social">
+        <p class="footer__column-title">Социальные сети</p>
+        <div class="footer__column-socialIcons">
+          <a class="footer__column-facebook" href="https://www.facebook.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/facebook.svg" alt="facebook" />
+          </a>
+          <a class="footer__column-instagram" href="https://www.instagram.com/markis.consulting/" target="_blank" rel="noopener noreferrer">
+            <img src="../icons/instagram.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__column">
+      <p class="footer__column-title">Свяжитесь с нами</p>
+      <p class="footer__column-text">г. Харьков</p>
+      <p class="footer__column-text"><a href="tel:+380685221952">+38 068 522 19 52</a></p>
+      <p class="footer__column-text"><a href="tel:+380955221952">+38 095 522 19 52</a></p>
+      <p class="footer__column-text"><a href="mailto:markis.consulting@gmail.com">markis.consulting@gmail.com</a></p>
+      <div class="footer__column-message">
+        <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(99, 230, 190)"></i></a>
+        <a href="viber://chat?number=%2B380685221952">
+          <i class="fa-brands fa-viber" style="color: rgb(177, 151, 252)"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__resume">
+    <p>
+      МАРКИС КОНСАЛТИНГ — бухгалтерское сопровождение ФЛП и ООО, ведение бухгалтерского и налогового учета.
+    </p>
+    <p></p>
+  </div>
+  <div class="footer_copyright">© <span id="footerYear"></span> МАРКИС КОНСАЛТИНГ. Все права защищены.</div>
+</footer> <button class="scroll-top" id="scrollTop" aria-label="Вгору">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
+  </svg>
+</button>, <div class="call-widget" id="callWidget">
+  <!-- Плашка с номером для десктопа -->
+  <div class="call-popup" id="callPopup">
+    <a href="tel:+380991234567" class="phone-number">+38 (068) 522-19-52</a>
+    <button type="button" class="copy-btn" id="copyPhone" title="Скопіювати номер" aria-label="Скопіювати номер">
+      <svg viewBox="0 0 24 24" width="16" height="16">
+        <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" fill="currentColor" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Основная кнопка (аналог вашей scroll-top) -->
+  <a href="tel:+380685221952" class="call-btn" id="callBtn" aria-label="Зателефонувати">
+    <svg viewBox="0 0 24 24" width="24" height="24">
+      <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor" />
+    </svg>
+  </a>
+</div>
+
+    </div>
+    <script src="../js/app.min.js?_v=20261215151218"></script>
   </body>
 </html>

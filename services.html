@@ -5,39 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
 
-  <link rel="icon" type="image/png" href="img/Logo_Favicon-removebg-preview.png" />
+  <link rel="canonical" href="https://markisconsulting.com.ua/" />
+  <link rel="alternate" hreflang="uk" href="https://markisconsulting.com.ua/" />
+  <link rel="alternate" hreflang="ru" href="https://markisconsulting.com.ua/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://markisconsulting.com.ua/" />
+
+  <link rel="icon" type="image/png" href="/img/Logo_Favicon-removebg-preview.png" />
 
   <!-- icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261214172026" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css?_v=20261215151218" />
 
   <!-- fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261214172026"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap&_v=20261215151218"
     rel="stylesheet"
   />
 
   <!-- скрипты  -->
-  <script src="https://www.google.com/recaptcha/api.js?_v=20261214172026" async defer></script>
+  <script src="https://www.google.com/recaptcha/api.js?_v=20261215151218" async defer></script>
 
   <!-- style -->
-  <link rel="stylesheet" href="css/style.min.css?_v=20261214172026" />
+  <link rel="stylesheet" href="/css/style.min.css?_v=20261215151218" />
   <title>Маркіс Консалтинг | Послуги</title>
   <meta name="description" content="Бухгалтерські послуги та супровід для ТОВ і ФОП по всій Україні. Ми не гадаємо на цифрах, ми їх урівноважуємо в балансі." />
 
-  <!-- Open Graph -->
+  <!-- Open Graph & Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Markis Consulting" />
   <meta property="og:locale" content="uk_UA" />
+  <meta property="og:locale:alternate" content="ru_UA" />
   <meta property="og:title" content="Маркіс Консалтинг | Послуги" />
   <meta property="og:description" content="Бухгалтерські послуги та супровід для ТОВ і ФОП по всій Україні. Ми не гадаємо на цифрах, ми їх урівноважуємо в балансі." />
-  <meta property="og:url" content="https://markisconsulting.com.ua" />
+  <meta property="og:url" content="https://markisconsulting.com.ua/" />
   <meta property="og:image" content="https://markisconsulting.com.ua/img/markis.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-</head>
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Маркіс Консалтинг | Послуги" />
+  <meta name="twitter:description" content="Бухгалтерські послуги та супровід для ТОВ і ФОП по всій Україні. Ми не гадаємо на цифрах, ми їх урівноважуємо в балансі." />
+  <meta name="twitter:image" content="https://markisconsulting.com.ua/img/markis.webp" />
+</head>
   <body>
     <div class="wrapper">
       <main class="content">
@@ -90,7 +101,7 @@
           </div>
         </li>
 
-        <li class="header__menu-link" style="display: none;"><a href="about.html">Про нас</a></li>
+        <li class="header__menu-link" style="display: none"><a href="about.html">Про нас</a></li>
         <li class="header__menu-link"><a href="index.html#priceonmain">Ціни</a></li>
         <li class="header__menu-link"><a href="/#contact">Контакти</a></li>
       </ul>
@@ -139,7 +150,7 @@
             </ul>
           </li>
 
-          <li class="mobile-menu__nav-link" style="display: none;"><a href="about.html">Про нас</a></li>
+          <li class="mobile-menu__nav-link" style="display: none"><a href="about.html">Про нас</a></li>
           <li class="mobile-menu__nav-link"><a href="index.html#priceonmain">Ціни</a></li>
           <li class="mobile-menu__nav-link"><a href="/#contact">Контакти</a></li>
         </ul>
@@ -150,10 +161,8 @@
     <div class="header__actions">
       <!-- ЯЗЫКИ -->
       <div class="header__lang-panel">
-        <!-- Сделали кнопкой, добавили aria-атрибуты -->
         <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">UA</button>
 
-        <!-- Добавили hidden по умолчанию -->
         <ul class="header__lang-list" id="lang-submenu" hidden>
           <li class="header__lang-item">
             <a href="/ru/" hreflang="ru" lang="ru">RU</a>
@@ -169,12 +178,12 @@
 </header>
 
         <!--  -->
-        <div class="serviceshero">
+        <section class="serviceshero">
           <div class="serviceshero__container">
             <h1>Основний спектр бухгалтерських послуг для підприємців та компаній</h1>
             <a class="hero__lead" href="#contact">Отримати консультацію</a>
           </div>
-        </div>
+        </section>
         <div class="main__container">
           <nav class="breadcrumbs" aria-label="Хлібні крихти">
             <ul class="breadcrumbs__list">
@@ -184,136 +193,140 @@
               <li class="breadcrumbs__item breadcrumbs__item--current" aria-current="page">Послуги</li>
             </ul>
           </nav>
-          <div class="services__title h2">Послуги</div>
-          <div class="servicescards">
-            <div class="servicescards__container">
-              <div class="servicescards__cards">
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Супровід ТОВ</div>
-                  <div class="servicescard__price">від <span id="tovthirdprice">3830</span> грн/міс</div>
-                  <ul class="servicescard__list">
-                    <li><a href="tov.html">ТОВ на єдиному податку ➜</a></li>
-                    <li><a href="tov.html">ТОВ на загальній системі ➜</a></li>
-                    <li><a href="tovbezdiialnosti.html">ТОВ без діяльності ➜</a></li>
-                    <li><a href="valueaddedtax.html">Облік ПДВ ➜</a></li>
-                  </ul>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Супровід ФОП</div>
-                  <div class="servicescard__price">від <span id="fopfirstprice">3830</span> грн/міс</div>
-                  <ul class="servicescard__list">
-                    <li><a href="fopfirst.html">ФОП 1 група ➜</a></li>
-                    <li><a href="fopsecond.html">ФОП 2 група ➜</a></li>
-                    <li><a href="fopthird.html">ФОП 3 група ➜</a></li>
-                    <li><a href="fopthirdpdv.html">ФОП 3 група + ПДВ ➜</a></li>
-                    <li><a href="fopcommon.html">ФОП на загальній системі ➜</a></li>
-                  </ul>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Консультації</div>
-                  <div class="servicescard__price"><span id="consultprice">3830</span> грн / година</div>
-                  <p>Консультації з питань оподаткування, бухгалтерського обліку, звітності та організації діяльності ФОП і ТОВ.</p>
-                  <div class="servicescard__btn btn"><a href="consultation.html">Детальніше →</a></div>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Заробітна плата та кадровий облік</div>
-                  <div class="servicescard__price"><span id="salaryprice">3830</span> грн / працівник</div>
-                  <ul class="servicescard__list">
-                    <li>Нарахування зарплати та податків</li>
-                    <li>Кадрова документація</li>
-                  </ul>
-                  <div class="servicescard__btn btn"><a href="salary.html">Детальніше →</a></div>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Облік ПДВ</div>
-                  <div class="servicescard__price">від <span id="pdvprice">3830</span> грн /міс</div>
-                  <ul class="servicescard__list">
-                    <li>Податкові зобов’язання</li>
-                    <li>Податковий кредит</li>
-                    <li>Реєстрація податкових накладних</li>
-                    <li>Розблокування податкових накладних</li>
-                    <li>Податкова звітність</li>
-                  </ul>
-                  <div class="servicescard__btn btn"><a href="valueaddedtax.html">Детальніше →</a></div>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Звітність ФОП та ТОВ — складання і подання</div>
-                  <div class="servicescard__price">від <span id="zvitprice">3830</span> грн</div>
-                  <ul class="servicescard__list">
-                    <li>Підготовка звітності ФОП і ТОВ</li>
-                    <li>Контроль строків та коректності подачі</li>
-                    <li>Контроль квитанції про прийняття</li>
-                    <li>Виправлення помилок та уточнюючі звіти</li>
-                    <li>Звітність без договору супроводу</li>
-                  </ul>
-                  <div class="servicescard__btn btn"><a href="zvitnist.html">Детальніше →</a></div>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3" id="unblocking">Розблокування податкових накладних</div>
-                  <div class="servicescard__price">від <span id="unblockingprice">3830</span> грн</div>
-                  <ul class="servicescard__list">
-                    <li>Аналіз квитанції про зупинення реєстрації ПН/РК та визначення причин блокування.</li>
-                    <li>Перевірка відповідності операції критеріям моніторингу ризиків.</li>
-                    <li>Аналіз документів, що підтверджують реальність господарської операції.</li>
-                    <li>Подання пакета документів для розблокування податкової накладної.</li>
-                    <li>Підготовка письмових пояснень для комісії ДПС.</li>
-                    <li>Підготовка та подання таблиці даних платника ПДВ.</li>
-                    <li>Супровід подання додаткових документів на запит комісії.</li>
-                    <li>Підготовка скарги у разі відмови в реєстрації.</li>
-                    <li>Консультаційний супровід щодо подальших дій для усунення причин блокування.</li>
-                  </ul>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Нульова звітність для ФОП і ТОВ</div>
-                  <div class="servicescard__about"></div>
-                  <div class="servicescard__price">від <span id="zerozvitprice">3830</span> грн</div>
-                  <ul class="servicescard__list">
-                    <li>Аналіз податкового статусу ФОП або ТОВ та визначення обов'язкової звітності.</li>
-                    <li>Перевірка відсутності доходів та господарських операцій за звітний період.</li>
-                    <li>Підготовка нульових декларацій платника єдиного податку.</li>
-                    <li>Підготовка декларацій про майновий стан і доходи для ФОП на загальній системі.</li>
-                    <li>Підготовка декларацій з податку на прибуток для ТОВ.</li>
-                    <li>Підготовка фінансової звітності для ТОВ.</li>
-                    <li>Підготовка декларацій з ПДВ за відсутності оподатковуваних операцій.</li>
-                    <li>Контроль отримання квитанцій № 1 та № 2.</li>
-                  </ul>
-                </div>
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Товарний облік для ФОП</div>
-                  <div class="servicescard__price">від <span id="productformprice">3830</span> грн / міс</div>
-                  <ul class="servicescard__list">
-                    <li>Перевірка обов’язку ведення обліку (загальна система, ПДВ, ТСПТ, медтовари, ювелірні вироби).</li>
-                    <li>Складання опису залишків товарів на початок ведення обліку.</li>
-                    <li>Ведення Форми обліку товарних запасів згідно з Наказом Мінфіну № 496.</li>
-                    <li>Перевірка та систематизація первинних документів на товар (накладних, чеків, актів закупівлі).</li>
-                    <li>Контроль руху товарів та актуальних залишків за кожним місцем продажу.</li>
-                    <li>Підготовка повного пакета документів для захисту від штрафів під час перевірок ДПС.</li>
-                  </ul>
-                </div>
 
-                <div class="servicescard">
-                  <div class="servicescard__title h3">Разові послуги</div>
-                  <div class="servicescard__price"></div>
-                  <ul class="servicescard__list">
-                    <li>Реєстрація платника ПДВ</li>
-                    <li>Анулювання реєстрації платника ПДВ</li>
-                    <li>Зміна системи оподаткування</li>
-                    <li>Звірка розрахунків із бюджетом</li>
-                    <li>Підбір та зміна КВЕДів</li>
-                    <li>Подання повідомлення за формою 20-ОПП</li>
-                    <li>Реєстрація ПРРО</li>
-                    <li>Оформлення прийому / звільнення працівника</li>
-                    <li>Відновлення обліку</li>
-                    <li>Звірка залишків на рахунках бухгалтерського обліку</li>
-                    <li><span style="font-weight: bold">І це далеко не весь перелік — звертайтеся</span></li>
-                  </ul>
+          <section class="services">
+            <h2 class="services__title h2">Послуги</h2>
+            <div class="servicescards">
+              <div class="servicescards__container">
+                <div class="servicescards__cards">
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Супровід ТОВ</h3>
+                    <div class="servicescard__price">від <span id="tovthirdprice">3830</span> грн/міс</div>
+                    <ul class="servicescard__list">
+                      <li><a href="tov.html">ТОВ на єдиному податку ➜</a></li>
+                      <li><a href="tov.html">ТОВ на загальній системі ➜</a></li>
+                      <li><a href="tovbezdiialnosti.html">ТОВ без діяльності ➜</a></li>
+                      <li><a href="valueaddedtax.html">Облік ПДВ ➜</a></li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Супровід ФОП</h3>
+                    <div class="servicescard__price">від <span id="fopfirstprice">3830</span> грн/міс</div>
+                    <ul class="servicescard__list">
+                      <li><a href="fopfirst.html">ФОП 1 група ➜</a></li>
+                      <li><a href="fopsecond.html">ФОП 2 група ➜</a></li>
+                      <li><a href="fopthird.html">ФОП 3 група ➜</a></li>
+                      <li><a href="fopthirdpdv.html">ФОП 3 група + ПДВ ➜</a></li>
+                      <li><a href="fopcommon.html">ФОП на загальній системі ➜</a></li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Консультації</h3>
+                    <div class="servicescard__price"><span id="consultprice">3830</span> грн / година</div>
+                    <p>Консультації з питань оподаткування, бухгалтерського обліку, звітності та організації діяльності ФОП і ТОВ.</p>
+                    <div class="servicescard__btn btn"><a href="consultation.html">Детальніше →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Заробітна плата та кадровий облік</h3>
+                    <div class="servicescard__price"><span id="salaryprice">3830</span> грн / працівник</div>
+                    <ul class="servicescard__list">
+                      <li>Нарахування зарплати та податків</li>
+                      <li>Кадрова документація</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="salary.html">Детальніше →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Облік ПДВ</h3>
+                    <div class="servicescard__price">від <span id="pdvprice">3830</span> грн /міс</div>
+                    <ul class="servicescard__list">
+                      <li>Податкові зобов’язання</li>
+                      <li>Податковий кредит</li>
+                      <li>Реєстрація податкових накладних</li>
+                      <li>Розблокування податкових накладних</li>
+                      <li>Податкова звітність</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="valueaddedtax.html">Детальніше →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Звітність ФОП та ТОВ — складання і подання</h3>
+                    <div class="servicescard__price">від <span id="zvitprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Підготовка звітності ФОП і ТОВ</li>
+                      <li>Контроль строків та коректності подачі</li>
+                      <li>Контроль квитанції про прийняття</li>
+                      <li>Виправлення помилок та уточнюючі звіти</li>
+                      <li>Звітність без договору супроводу</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="zvitnist.html">Детальніше →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3" id="unblocking">Розблокування податкових накладних</h3>
+                    <div class="servicescard__price">від <span id="unblockingprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Аналіз квитанції про зупинення реєстрації ПН/РК та визначення причин блокування.</li>
+                      <li>Перевірка відповідності операції критеріям моніторингу ризиків.</li>
+                      <li>Аналіз документів, що підтверджують реальність господарської операції.</li>
+                      <li>Подання пакета документів для розблокування податкової накладної.</li>
+                      <li>Підготовка письмових пояснень для комісії ДПС.</li>
+                      <li>Підготовка та подання таблиці даних платника ПДВ.</li>
+                      <li>Супровід подання додаткових документів на запит комісії.</li>
+                      <li>Підготовка скарги у разі відмови в реєстрації.</li>
+                      <li>Консультаційний супровід щодо подальших дій для усунення причин блокування.</li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Нульова звітність для ФОП і ТОВ</h3>
+                    <div class="servicescard__about"></div>
+                    <div class="servicescard__price">від <span id="zerozvitprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Аналіз податкового статусу ФОП або ТОВ та визначення обов'язкової звітності.</li>
+                      <li>Перевірка відсутності доходів та господарських операцій за звітний період.</li>
+                      <li>Підготовка нульових декларацій платника єдиного податку.</li>
+                      <li>Підготовка декларацій про майновий стан і доходи для ФОП на загальній системі.</li>
+                      <li>Підготовка декларацій з податку на прибуток для ТОВ.</li>
+                      <li>Підготовка фінансової звітності для ТОВ.</li>
+                      <li>Підготовка декларацій з ПДВ за відсутності оподатковуваних операцій.</li>
+                      <li>Контроль отримання квитанцій № 1 та № 2.</li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Товарний облік для ФОП</h3>
+                    <div class="servicescard__price">від <span id="productformprice">3830</span> грн / міс</div>
+                    <ul class="servicescard__list">
+                      <li>Перевірка обов’язку ведення обліку (загальна система, ПДВ, ТСПТ, медтовари, ювелірні вироби).</li>
+                      <li>Складання опису залишків товарів на початок ведення обліку.</li>
+                      <li>Ведення Форми обліку товарних запасів згідно з Наказом Мінфіну № 496.</li>
+                      <li>Перевірка та систематизація первинних документів на товар (накладних, чеків, актів закупівлі).</li>
+                      <li>Контроль руху товарів та актуальних залишків за кожним місцем продажу.</li>
+                      <li>Підготовка повного пакета документів для захисту від штрафів під час перевірок ДПС.</li>
+                    </ul>
+                  </div>
+
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Разові послуги</h3>
+                    <div class="servicescard__price"></div>
+                    <ul class="servicescard__list">
+                      <li>Реєстрація платника ПДВ</li>
+                      <li>Анулювання реєстрації платника ПДВ</li>
+                      <li>Зміна системи оподаткування</li>
+                      <li>Звірка розрахунків із бюджетом</li>
+                      <li>Підбір та зміна КВЕДів</li>
+                      <li>Подання повідомлення за формою 20-ОПП</li>
+                      <li>Реєстрація ПРРО</li>
+                      <li>Оформлення прийому / звільнення працівника</li>
+                      <li>Відновлення обліку</li>
+                      <li>Звірка залишків на рахунках бухгалтерського обліку</li>
+                      <li><span style="font-weight: bold">І це далеко не весь перелік — звертайтеся</span></li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="tovcall">
+          </section>
+
+          <section class="tovcall">
             <div class="tovcall__container">
-              <div class="tovcall__title h2">Маєте запитання щодо бухгалтерського супроводу або хочете розрахувати вартість послуг?</div>
+              <h2 class="tovcall__title h2">Маєте запитання щодо бухгалтерського супроводу або хочете розрахувати вартість послуг?</h2>
               <div class="tovcall__subtitle">
                 Перший дзвінок — без зобов’язань. <br />
                 Розкажіть про свій бізнес — визначимо, як можемо вам допомогти.
@@ -331,7 +344,7 @@
                 </a>
               </div>
             </div>
-          </div>
+          </section>
         </div>
       </main>
       <!--  -->
@@ -349,12 +362,12 @@
     <div class="footer__column">
       <p class="footer__column-title">Супровід та послуги</p>
       <ul class="footer__column-list">
-        <li><a href="../fopfirst.html"></a>ФОП 1 група</li>
-        <li><a href="../fopsecond.html"></a>ФОП 2 група</li>
-        <li><a href="../fopthird.html"></a>ФОП 3 група</li>
-        <li><a href="../fopthirdpdv.html"></a>ФОП 3 група + ПДВ</li>
-        <li><a href="../fopcommon.html"></a>ФОП на загальній системі</li>
-        <li><a href="../tov.html"></a>Супровід ТОВ</li>
+        <li><a href="../fopfirst.html">ФОП 1 група</a></li>
+        <li><a href="../fopsecond.html">ФОП 2 група</a></li>
+        <li><a href="../fopthird.html">ФОП 3 група</a></li>
+        <li><a href="../fopthirdpdv.html">ФОП 3 група + ПДВ</a></li>
+        <li><a href="../fopcommon.html">ФОП на загальній системі</a></li>
+        <li><a href="../tov.html">Супровід ТОВ</a></li>
         <li><a href="../tovbezdiialnosti.html">ТОВ без діяльності</a></li>
         <li><a href="../services.html">Послуги</a></li>
       </ul>
@@ -379,7 +392,7 @@
       <p class="footer__column-text">м. Харків</p>
       <p class="footer__column-text"><a href="tel:+380685221952">+38 068 522 19 52</a></p>
       <p class="footer__column-text"><a href="tel:+380955221952">+38 095 522 19 52</a></p>
-      <p class="footer__column-text"><a href="mailto:">markis.consulting@gmail.com</a></p>
+      <p class="footer__column-text"><a href="mailto:markis.consulting@gmail.com">markis.consulting@gmail.com</a></p>
       <div class="footer__column-message">
         <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(99, 230, 190)"></i></a>
         <a href="viber://chat?number=%2B380685221952">
@@ -395,8 +408,7 @@
     <p></p>
   </div>
   <div class="footer_copyright">© <span id="footerYear"></span> МАРКІС КОНСАЛТИНГ. Усі права захищені.</div>
-</footer>
- <button class="scroll-top" id="scrollTop" aria-label="Вгору">
+</footer> <button class="scroll-top" id="scrollTop" aria-label="Вгору">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M12 4l-8 8h5v8h6v-8h5z" fill="currentColor" />
   </svg>
@@ -420,6 +432,6 @@
 </div>
     </div>
 
-    <script src="js/app.min.js?_v=20261214172026"></script>
+    <script src="js/app.min.js?_v=20261215151218"></script>
   </body>
 </html>
