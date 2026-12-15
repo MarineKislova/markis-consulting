@@ -1,6 +1,6 @@
 import * as commonFunctions from "./modules/functions.js";
 import { initAccordionFAQ } from "./modules/accordeonFAQ.js";
-import { initPrices } from './modules/price.js';
+import { initPrices } from "./modules/price.js";
 
 commonFunctions.isWebp();
 
@@ -87,6 +87,29 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Языки
   initDropdown(".header__lang-panel", ".header__lang-toggle", ".header__lang-list");
+
+  const langLink = document.querySelector(".header__lang-list a");
+
+  if (!langLink) return;
+
+  const currentPath = window.location.pathname;
+  const targetLang = langLink.getAttribute("hreflang");
+
+  let targetPath;
+
+  if (targetLang === "uk") {
+    // RU → UA
+    targetPath = currentPath.replace(/^\/ru(?=\/|$)/, "");
+
+    if (targetPath === "" || targetPath === "/index.html") {
+      targetPath = "/";
+    }
+  } else {
+    // UA → RU
+    targetPath = currentPath === "/" || currentPath === "/index.html" ? "/ru/" : "/ru" + currentPath;
+  }
+
+  langLink.href = targetPath + window.location.search + window.location.hash;
 
   // Мобильное меню
   initDropdown(".mobile-menu__nav-link.link-has-child", ".mobile-menu__nav-dropdown", ".mobile-menu__submenu-links");

@@ -1,2 +1,124 @@
-<header>
+<header class="header">
+  <div class="header__container">
+    <!-- logo -->
+    <div class="header__logo">
+      <a href="/ru/" aria-label="home"><img src="../img/logo1-removebg-preview.png" alt="logo" /></a>
+    </div>
+
+    <!-- navigation -->
+    <nav class="header__nav" aria-label="navigation on main page">
+      <ul class="header__menu">
+        <li class="header__menu-link"><a href="/ru/">Главная</a></li>
+
+        <!-- пункт меню с выпадающим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="services-submenu">Сопровождение</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="services-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="tov.html">Сопровождение ООО</a></li>
+              <li class="header__submenu-link"><a href="tovbezdiialnosti.html">ООО без деятельности</a></li>
+              <li class="header__submenu-link"><a href="fopfirst.html">ФЛП 1 группа</a></li>
+              <li class="header__submenu-link"><a href="fopsecond.html">ФЛП 2 группа</a></li>
+              <li class="header__submenu-link"><a href="fopthird.html">ФЛП 3 группа без НДС</a></li>
+              <li class="header__submenu-link"><a href="fopthirdpdv.html">ФЛП 3 группа с НДС</a></li>
+              <li class="header__submenu-link"><a href="fopcommon.html">ФЛП на общей системе</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- пункт меню с выпадающим списком -->
+        <li class="header__menu-link link-has-child">
+          <!-- Кнопка-триггер для открытия меню -->
+          <button type="button" class="header__menu-dropdown" aria-expanded="false" aria-controls="service-submenu">Услуги</button>
+
+          <!-- Выпадающее меню (изначально скрыто через hidden) -->
+          <div class="header__submenu" id="products-submenu" hidden>
+            <ul class="header__submenu-links">
+              <li class="header__submenu-link"><a href="../consultation.html">Консультация бухгалтера</a></li>
+              <li class="header__submenu-link"><a href="../salary.html">Заработная плата и кадровый учет</a></li>
+              <li class="header__submenu-link"><a href="../valueaddedtax.html">Учет НДС</a></li>
+              <li class="header__submenu-link"><a href="../zvitnist.html">Отчетность ФЛП и ООО</a></li>
+              <li class="header__submenu-link"><a href="../services.html#unblocking">Разблокировка НН</a></li>
+              <li class="header__submenu-link"><a href="services.html">Все услуги →</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="header__menu-link" style="display: none"><a href="about.html">О нас</a></li>
+        <li class="header__menu-link"><a href="index.html#priceonmain">Цены</a></li>
+        <li class="header__menu-link"><a href="/ru/#contact">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <!-- burger menu -->
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="mobile navigation">
+        <ul class="mobile-menu__nav-links">
+          <li class="mobile-menu__nav-link"><a href="/ru">Главная</a></li>
+
+          <!-- пункт меню с выпадающим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-services-submenu">Сопровождение</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-services-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="tov.html">Сопровождение ООО</a></li>
+              <li class="mobile-menu__submenu-link"><a href="tovbezdiialnosti.html">ООО без деятельности</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopfirst.html">ФЛП 1 группа</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopsecond.html">ФЛП 2 группа</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthird.html">ФЛП 3 группа без НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopthirdpdv.html">ФЛП 3 группа с НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="fopcommon.html">ФЛП на общей системе</a></li>
+            </ul>
+          </li>
+
+          <!-- пункт меню с выпадающим списком -->
+          <li class="mobile-menu__nav-link link-has-child">
+            <!-- Кнопка-триггер для открытия меню -->
+            <button type="button" class="mobile-menu__nav-dropdown" aria-expanded="false" aria-controls="mobile-products-submenu">Услуги</button>
+
+            <ul class="mobile-menu__submenu-links" id="mobile-products-submenu" hidden>
+              <li class="mobile-menu__submenu-link"><a href="../consultation.html">Консультация бухгалтера</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../salary.html">Заработная плата и кадровый учет</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../valueaddedtax.html">Учет НДС</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../zvitnist.html">Отчетность ФЛП и ООО</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../services.html#unblocking">Разблокировка налоговых накладных</a></li>
+              <li class="mobile-menu__submenu-link"><a href="../services.html">Все услуги →</a></li>
+            </ul>
+          </li>
+
+          <li class="mobile-menu__nav-link" style="display: none"><a href="about.html">О нас</a></li>
+          <li class="mobile-menu__nav-link"><a href="index.html#priceonmain">Цены</a></li>
+          <li class="mobile-menu__nav-link"><a href="/ru/#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- communication buttons -->
+    <div class="header__actions">
+      <!-- ЯЗЫКИ -->
+      <div class="header__lang-panel">
+        <button type="button" class="header__lang-toggle active-lang" aria-expanded="false" aria-controls="lang-submenu">RU</button>
+
+        <ul class="header__lang-list" id="lang-submenu" hidden>
+          <li class="header__lang-item">
+            <a href="/" hreflang="uk" lang="uk">UA</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <button class="header__btn btn open-modal" aria-controls="open-modal" aria-expanded="false"><a href="tel:+380685221952">+38 068 522 19 52</a></button>
+    </div>
+  </div>
+  <!-- end header -->
 </header>

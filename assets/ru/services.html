@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+  @@include('htmlRu/headRu.html', { "title": "Маркіс Консалтинг | Послуги" })
+  <body>
+    <div class="wrapper">
+      <main class="content">
+        @@include('htmlRu/headerRu.html', {})
+        <!--  -->
+        <section class="serviceshero">
+          <div class="serviceshero__container">
+            <h1>Основной спектр бухгалтерских услуг для предпринимателей и компаний</h1>
+            <a class="hero__lead" href="#contact">Получить консультацию</a>
+          </div>
+        </section>
+        <div class="main__container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ul class="breadcrumbs__list">
+              <li class="breadcrumbs__item">
+                <a class="breadcrumbs__link" href="/">Главная</a>
+              </li>
+              <li class="breadcrumbs__item breadcrumbs__item--current" aria-current="page">Услуги</li>
+            </ul>
+          </nav>
+
+          <section class="services">
+            <h2 class="services__title h2">Услуги</h2>
+            <div class="servicescards">
+              <div class="servicescards__container">
+                <div class="servicescards__cards">
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Сопровождение ООО</h3>
+                    <div class="servicescard__price">от <span id="tovthirdprice">3830</span> грн/мес</div>
+                    <ul class="servicescard__list">
+                      <li><a href="tov.html">ООО на едином налоге ➜</a></li>
+                      <li><a href="tov.html">ООО на общей системе ➜</a></li>
+                      <li><a href="tovbezdiialnosti.html">ООО без деятельности ➜</a></li>
+                      <li><a href="valueaddedtax.html">Учет НДС ➜</a></li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Сопровождение ФЛП</h3>
+                    <div class="servicescard__price">от <span id="fopfirstprice">3830</span> грн/мес</div>
+                    <ul class="servicescard__list">
+                      <li><a href="fopfirst.html">ФЛП 1 группа ➜</a></li>
+                      <li><a href="fopsecond.html">ФЛП 2 группа ➜</a></li>
+                      <li><a href="fopthird.html">ФЛП 3 группа ➜</a></li>
+                      <li><a href="fopthirdpdv.html">ФЛП 3 группа + НДС ➜</a></li>
+                      <li><a href="fopcommon.html">ФЛП на общей системе ➜</a></li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Консультации</h3>
+                    <div class="servicescard__price"><span id="consultprice">3830</span> грн / час</div>
+                    <p>Консультации по вопросам налогообложения, бухгалтерского учета, отчетности и организации деятельности ФЛП и ООО.</p>
+                    <div class="servicescard__btn btn"><a href="consultation.html">Подробнее →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Заработная плата и кадровый учет</h3>
+                    <div class="servicescard__price"><span id="salaryprice">3830</span> грн / сотрудник</div>
+                    <ul class="servicescard__list">
+                      <li>Начисление зарплаты и налогов</li>
+                      <li>Кадровая документация</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="salary.html">Подробнее →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Учет НДС</h3>
+                    <div class="servicescard__price">от <span id="pdvprice">3830</span> грн /мес</div>
+                    <ul class="servicescard__list">
+                      <li>Налоговые обязательства</li>
+                      <li>Налоговый кредит</li>
+                      <li>Регистрация налоговых накладных</li>
+                      <li>Разблокировка налоговых накладных</li>
+                      <li>Налоговая отчетность</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="valueaddedtax.html">Подробнее →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Отчетность ФЛП и ООО — составление и подача</h3>
+                    <div class="servicescard__price">от <span id="zvitprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Подготовка отчетности ФЛП и ООО</li>
+                      <li>Контроль сроков и корректности подачи</li>
+                      <li>Контроль квитанции о принятии</li>
+                      <li>Исправление ошибок и уточняющие отчеты</li>
+                      <li>Отчетность без договора сопровождения</li>
+                    </ul>
+                    <div class="servicescard__btn btn"><a href="zvitnist.html">Подробнее →</a></div>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3" id="unblocking">Разблокировка налоговых накладных</h3>
+                    <div class="servicescard__price">от <span id="unblockingprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Анализ квитанции о приостановлении регистрации НН/РК и определение причин блокировки.</li>
+                      <li>Проверка соответствия операции критериям мониторинга рисков.</li>
+                      <li>Анализ документов, подтверждающих реальность хозяйственной операции.</li>
+                      <li>Подача пакета документов для разблокировки налоговой накладной.</li>
+                      <li>Подготовка письменных пояснений для комиссии ГНС.</li>
+                      <li>Подготовка и подача таблицы данных плательщика НДС.</li>
+                      <li>Сопровождение подачи дополнительных документов по запросу комиссии.</li>
+                      <li>Подготовка жалобы в случае отказа в регистрации.</li>
+                      <li>Консультационное сопровождение по дальнейшим действиям для устранения причин блокировки.</li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Нулевая отчетность для ФЛП и ООО</h3>
+                    <div class="servicescard__about"></div>
+                    <div class="servicescard__price">от <span id="zerozvitprice">3830</span> грн</div>
+                    <ul class="servicescard__list">
+                      <li>Анализ налогового статуса ФЛП или ООО и определение обязательной отчетности.</li>
+                      <li>Проверка отсутствия доходов и хозяйственных операций за отчетный период.</li>
+                      <li>Подготовка нулевых деклараций плательщика единого налога.</li>
+                      <li>Подготовка деклараций об имущественном состоянии и доходах для ФЛП на общей системе.</li>
+                      <li>Подготовка деклараций по налогу на прибыль для ООО.</li>
+                      <li>Подготовка финансовой отчетности для ООО.</li>
+                      <li>Подготовка деклараций по НДС при отсутствии налогооблагаемых операций.</li>
+                      <li>Контроль получения квитанций № 1 и № 2.</li>
+                    </ul>
+                  </div>
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Товарный учет для ФЛП</h3>
+                    <div class="servicescard__price">от <span id="productformprice">3830</span> грн / мес</div>
+                    <ul class="servicescard__list">
+                      <li>Проверка обязанности ведения учета (общая система, НДС, технически сложные бытовые товары, медицинские товары, ювелирные изделия).</li>
+                      <li>Составление описания остатков товаров на начало ведения учета.</li>
+                      <li>Ведение Формы учета товарных запасов согласно Приказу Минфина № 496.</li>
+                      <li>Проверка и систематизация первичных документов на товар (накладных, чеков, актов закупки).</li>
+                      <li>Контроль движения товаров и актуальных остатков по каждому месту продажи.</li>
+                      <li>Подготовка полного пакета документов для защиты от штрафов во время проверок ГНС.</li>
+                    </ul>
+                  </div>
+
+                  <div class="servicescard">
+                    <h3 class="servicescard__title h3">Разовые услуги</h3>
+                    <div class="servicescard__price"></div>
+                    <ul class="servicescard__list">
+                      <li>Регистрация плательщика НДС</li>
+                      <li>Аннулирование регистрации плательщика НДС</li>
+                      <li>Изменение системы налогообложения</li>
+                      <li>Сверка расчетов с бюджетом</li>
+                      <li>Подбор и изменение КВЭДов</li>
+                      <li>Подача уведомления по форме 20-ОПП</li>
+                      <li>Регистрация ПРРО</li>
+                      <li>Оформление приема / увольнения сотрудника</li>
+                      <li>Восстановление учета</li>
+                      <li>Сверка остатков на счетах бухгалтерского учета</li>
+                      <li><span style="font-weight: bold">И это далеко не весь перечень — обращайтесь</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="tovcall">
+            <div class="tovcall__container">
+              <h2 class="tovcall__title h2">Есть вопросы по бухгалтерскому сопровождению или хотите рассчитать стоимость услуг?</h2>
+              <div class="tovcall__subtitle">
+                Первый звонок — без обязательств. <br />
+                Расскажите о своем бизнесе — определим, чем можем вам помочь.
+              </div>
+              <p>Позвоните или напишите</p>
+
+              <div class="tovcall__phone">
+                <a href="tel:+380685221952">+38 068 522 19 52</a>
+                <a href="tel:+380955221952">+38 095 522 19 52</a>
+              </div>
+              <div class="tovcall__message">
+                <a href="https://wa.me/380685221952" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(34, 193, 145)"></i></a>
+                <a href="viber://chat?number=%2B380685221952">
+                  <i class="fa-brands fa-viber" style="color: rgb(122, 100, 188)"></i>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!--  -->
+      @@include('htmlRu/footerRu.html', {}) @@include('htmlRu/scroll-top.html', {}), @@include('htmlRu/call.html', {})
+    </div>
+
+    <script src="../js/app.min.js"></script>
+  </body>
+</html>
